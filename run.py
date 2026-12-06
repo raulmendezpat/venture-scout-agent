@@ -93,7 +93,13 @@ def main(argv: list[str] | None = None) -> int:
     # the analysis), plus this run's new items; falls back to the trend window on a quiet run.
     recent_start = (now.date() - timedelta(days=cfg["run"].get("evidence_days", 3))).isoformat()
     evidence = store.items_between(recent_start, today) or store.items_between(tr["window"]["current"][0], today)
-    ideas = analyst.analyse_ideas(llm, cfg, founder, evidence, tr, ledger)
+    try:
+        ideas = analyst.analyse_ideas(llm, cfg, founder, evidence, tr, ledger)
+    except Exception as exc:   # still send the rest of the report
+        log.exception("Idea analyst failed")
+        errors.append(f"ideas: {exc}")
+        ideas = {"market_summary": "El analista de ideas falló en esta ejecución; ver Notas de la ejecución.",
+                 "domain_scores": [], "ideas": []}
     for idea in ideas["ideas"]:
         store.save_idea(idea, run_id, today)
     store.commit()

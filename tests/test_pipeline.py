@@ -246,3 +246,34 @@ def test_report_goes_to_extra_recipients(monkeypatch):
     report.send("s", "# hola", to)
     assert sent["to"] == "me@gmail.com, Lumendez7@hotmail.com"
     assert report.recipient(cfg) == "me@gmail.com"   # failure notices and test emails: main recipient only
+
+
+def test_stringified_lists_are_repaired():
+    from agents.common import coerce, schema_errors
+    raw = {"market_summary": "x",
+           "domain_scores": '[{"domain": "d", "score": 70, "reason": "r"}]',
+           "ideas": "[]"}
+    fixed = coerce(raw, analyst.IDEAS_SCHEMA)
+    assert fixed["domain_scores"][0]["score"] == 70 and fixed["ideas"] == []
+    assert schema_errors(fixed, analyst.IDEAS_SCHEMA) == []
+    assert schema_errors({"market_summary": "x", "domain_scores": "oops", "ideas": []}, analyst.IDEAS_SCHEMA)
+
+
+def test_invalid_result_is_retried():
+    from agents.common import LLM
+    calls = []
+    bad = _msg([{"type": "tool_use", "id": "t1", "name": "report", "input": {"items": "not a list"}}], "tool_use")
+    ok = _msg([{"type": "tool_use", "id": "t2", "name": "report", "input": {"items": [1]}}], "tool_use")
+    out = LLM(client=_client([bad, ok], calls)).structured(model="claude-sonnet-5-5", system="s", user="u",
+                                                           schema=SCHEMA, name="report")
+    assert out == {"items": [1]}
+    assert "Invalid result" in calls[1]["messages"][-1]["content"][0]["content"]
+
+
+def test_run_survives_idea_analyst_failure(tmp_path, monkeypatch):
+    def boom(*a, **k):
+        raise RuntimeError("Model did not return rank_ideas")
+    monkeypatch.setattr(analyst, "analyse_ideas", boom)
+    assert run.main(["--mock", "--db", str(tmp_path / "v.db"), "--today", "2026-12-06"]) == 0
+    md = sorted(run.ROOT.glob("out/2026-12-06_*/reports/2026-12-06.md"))[-1].read_text(encoding="utf-8")
+    assert "Error en ideas" in md and "## Red de contactos" in md

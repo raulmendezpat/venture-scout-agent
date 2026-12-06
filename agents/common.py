@@ -10,6 +10,38 @@ from typing import Any, Callable
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
+
+
+def coerce(value: Any, schema: dict) -> Any:
+    """Repair a common model slip: a nested array or object sent as a JSON string. Applied recursively."""
+    kind = schema.get("type")
+    if kind in ("array", "object") and isinstance(value, str):
+        try:
+            parsed = json.loads(value)
+        except ValueError:
+            return value
+        if (kind == "array" and isinstance(parsed, list)) or (kind == "object" and isinstance(parsed, dict)):
+            value = parsed
+    if kind == "array" and isinstance(value, list):
+        return [coerce(v, schema.get("items", {})) for v in value]
+    if kind == "object" and isinstance(value, dict):
+        props = schema.get("properties", {})
+        return {k: coerce(v, props.get(k, {})) for k, v in value.items()}
+    if kind == "integer" and isinstance(value, float) and value.is_integer():
+        return int(value)
+    return value
+
+
+def schema_errors(value: Any, schema: dict, limit: int = 5) -> list[str]:
+    """Readable schema violations, at most `limit`."""
+    from jsonschema import Draft202012Validator
+    out = []
+    for err in sorted(Draft202012Validator(schema).iter_errors(value), key=lambda e: list(e.path)):
+        where = "/".join(str(p) for p in err.path) or "(root)"
+        out.append(f"{where}: {err.message[:200]}")
+        if len(out) >= limit:
+            break
+    return out
 log = logging.getLogger("venture-scout")
 
 
@@ -111,8 +143,8 @@ class LLM:
             missing: list[str] = []
             own = [b for b in resp.content if getattr(b, "type", "") == "tool_use" and b.name == name]
             for block in own:
-                result = dict(block.input)
-                missing = [k for k in schema.get("required", []) if k not in result]
+                result = coerce(dict(block.input), schema)
+                missing = schema_errors(result, schema)
                 if not missing and resp.stop_reason != "max_tokens":
                     return result
             log.warning("%s attempt %d: stop=%s blocks=%s missing=%s", name, attempt + 1, resp.stop_reason,
@@ -125,7 +157,8 @@ class LLM:
                 max_tokens = min(max_tokens * 2, 32000)
             ask = (f"Your answer was cut off by the length limit. Call {name} again, complete, with fewer and "
                    f"shorter entries." if truncated else
-                   f"Incomplete: missing required fields {missing}. Call {name} again with ALL fields." if missing
+                   f"Invalid result: {'; '.join(missing)}. Call {name} again with the complete result. Every list "
+                   f"must be a real JSON array of objects, never a string." if missing
                    else f"Now call the {name} tool with your final answer. Do not search again.")
             if own:   # a tool call must be answered before the next user turn
                 messages.append({"role": "user", "content": [
