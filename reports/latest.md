@@ -1,299 +1,268 @@
-# Venture Scout, 2026-12-16
+# Venture Scout, 2026-12-17
 
-Fuentes revisadas: 10 grupos; elementos nuevos: 15 (de 79 encontrados). Ventana de tendencias: 2026-12-02 a 2026-12-16, 114 elementos, 62% sobre IA. Costo estimado: AUD 1.76.
+Fuentes revisadas: 10 grupos; elementos nuevos: 10 (de 62 encontrados). Ventana de tendencias: 2026-12-03 a 2026-12-17, 124 elementos, 61% sobre IA. Costo estimado: AUD 1.86.
 
 ## Qué cambió
 
-La obligación de divulgar decisiones automatizadas en la política de privacidad entró en vigor el 10 de diciembre de 2026, con guía publicada por la OAIC. Es el catalizador regulatorio más concreto del período y respalda el sprint de privacidad como idea principal. Los temas de cumplimiento siguen ganando peso (compliance sube en la serie semanal) mientras que "ai agents" como término genérico se desvanece, así que conviene vender cumplimiento y resultados medidos, no "agentes" en abstracto. Hay señales nuevas de demanda de proveedores locales de IA con compradores grandes: el acelerador con ANZ, CBA, NAB y Westpac recibió más de 500 postulaciones, y esas startups necesitarán debida diligencia, seguridad y gobernanza. RDTI sigue como la etiqueta con más alza, pero el sentimiento es mixto: la guía borrador de la ATO sobre IA y el cierre del Industry Growth Program restan entusiasmo. El sentimiento de los grupos "communities" y "national_programs" es bajo, por lo que conviene vender a clientes que pagan rápido y no depender de subsidios.
+La obligación de divulgar decisiones automatizadas en la política de privacidad entró en vigor el 10 de diciembre de 2026, lo que convierte el sprint de privacidad y decisiones automatizadas en la oportunidad con fecha límite más clara. Cumplimiento y Privacy Act siguen ganando presencia de forma persistente (compliance con pendiente positiva en 7 semanas), mientras el término ai agents se enfría en la última semana y debe tratarse con cautela. RDTI sube con fuerza (11 menciones acumuladas), pero el sentimiento es mixto: el borrador de la ATO sobre IA en asuntos fiscales y la reforma presupuestaria que aplica desde julio de 2028 generan incertidumbre; el plazo del 30 de abril de 2027 para registrar el ejercicio 2026 da una ventana real. El acelerador con bancos y 12 empresas de IA (más de 500 postulaciones) confirma que las startups que venden a bancos necesitan evidencias de seguridad y gobernanza, nicho donde Raúl es raro. Los programas de subsidios se debilitan (Industry Growth Program cerrado el 11 de diciembre), así que conviene no depender de subsidios para vender.
 
 ## Ideas recomendadas (pasan los filtros)
 
-### 1. Sprint de preparación para decisiones automatizadas y privacidad, para SMEs y ONGs (85.5/100, subiendo)
+### 1. Sprint de preparación para decisiones automatizadas y privacidad, para SMEs y ONGs (85.0/100, subiendo)
 
-Organizaciones cubiertas por la Privacy Act que usan IA en decisiones que afectan a personas (selección, puntaje, precios, triaje) pagan un sprint fijo de 1 a 2 semanas para cumplir la nueva obligación de divulgación. Raul entrega inventario de decisiones automatizadas, texto de divulgación, registro de supervisión humana y una sesión de revisión, todo remoto.
+Organizaciones cubiertas por la Privacy Act que usan IA en decisiones que afectan a personas (selección, puntaje, precios, triaje) pagan un sprint fijo de 1 a 2 semanas para cumplir la obligación de divulgación vigente desde el 10 de diciembre. Raúl entrega inventario de decisiones automatizadas, texto de divulgación, registro de supervisión humana y una sesión de revisión, todo remoto.
 
 | Señal de mercado | Fit contigo | Tiempo parcial | Sentimiento | Capital inicial | Horas/sem | Meses a ingreso | Conflicto QFD |
 |---|---|---|---|---|---|---|---|
-| 86 | 86 | 86 | 60 | AUD 400 | 10 | 1 | ninguno |
+| 86 | 86 | 88 | 60 | AUD 300 | 12 | 2 | ninguno |
 
-**Cliente:** SMEs y ONGs con ingresos sobre el umbral de la Privacy Act que usan IA en reclutamiento, crédito, precios o triaje; contadores y abogados que los asesoran.. **Modelo de ingreso:** Precio fijo por sprint (AUD 2.500 a 5.000), más chequeo anual opcional y plantillas licenciadas.
+**Cliente:** SMEs cubiertas por la Privacy Act, firmas de reclutamiento, financieras pequeñas, ONGs medianas y clínicas. **Modelo de ingreso:** Sprint fijo de 2.500 a 6.000 AUD; chequeo anual opcional por suscripción
 
-**Por qué ahora:** La obligación rige desde el 10 de diciembre de 2026 y la OAIC publicó guía; las organizaciones ahora buscan ayuda concreta. El tema 'automated decisions' aparece en seis semanas de la serie.
+**Por qué ahora:** La regla entró en vigor el 10 de diciembre de 2026 y la OAIC publicó guía; los clientes tienen una obligación concreta y pocos asesores ofrecen un paquete fijo.
 
-**Competencia:** Firmas legales y de privacidad grandes (caras para SMEs), plantillas gratuitas de la OAIC y consultoras de cumplimiento generalistas. Pocas ofrecen una entrega técnica rápida con inventario real de sistemas.
+**Competencia:** Estudios de abogados de privacidad (caros y lentos), consultoras de cumplimiento y plantillas gratuitas de la OAIC. Pocos ofrecen el lado técnico (inventario de sistemas y flujos de datos).
 
-**Prueba de validación:** Ofrecer 3 sprints piloto con descuento a contactos directos en 2 semanas; si al menos 1 paga o firma, validar; si ninguno responde tras 15 contactos, matar o reformular.
+**Prueba de validación:** Publicar una oferta en LinkedIn y escribir a 20 SMEs; meta: 3 llamadas de descubrimiento y 1 sprint pagado en 4 semanas.
 
 **Primeros pasos (2 semanas):**
 
-1. Armar la plantilla de inventario de decisiones automatizadas y el texto modelo de divulgación según la guía de la OAIC
-2. Publicar una página de oferta con precio fijo y un post en LinkedIn sobre el cambio del 10 de diciembre
-3. Contactar a 10 contadores, abogados de privacidad y bookkeepers de Moreton Bay y Brisbane para ofrecer un sprint piloto con descuento a cambio de testimonio
+1. Armar una plantilla de inventario de decisiones automatizadas y de texto de divulgación basada en la guía de la OAIC
+2. Contactar a 10 conocidos (contadores, reclutadores, clínicas) y ofrecer 3 sprints piloto con descuento a cambio de testimonio
+3. Declarar la actividad secundaria según la política de QFD y fijar precio y alcance
 
-**Nota sobre QFD:** Clientes del sector privado y ONGs, sin relación con QFD. Evitar ONGs de emergencia vinculadas a tu rol y declarar la actividad secundaria.
+**Nota sobre QFD:** Vender a empresas privadas y ONGs sin relación con QFD ni agencias del gobierno de Queensland. Declara la actividad secundaria igualmente.
 
-**Riesgos:** Confundir asesoría técnica con asesoría legal: incluir descargo y alianza con un abogado de privacidad; Muchas organizaciones pueden sentir que la guía de la OAIC basta; Mercado pequeño si el umbral de la ley excluye a muchas micro empresas
+**Riesgos:** Puede percibirse como asesoría legal: incluir aviso de que no es consejo jurídico y aliarte con un abogado; Muchas pequeñas empresas no están cubiertas por la Privacy Act; La urgencia puede diluirse si no hay fiscalización visible
 
-**Evidencia:** [1](https://ministers.ag.gov.au/media-centre/australians-gain-greater-visibility-ai-and-automated-decisions-10-12-2026)
+**Evidencia:** [1](https://ministers.ag.gov.au/media-centre/australians-gain-greater-visibility-ai-and-automated-decisions-10-12-2026), [2](https://privacy108.com.au/insights/ai-news-in-case-you-missed-it-december-2026/)
 
-### 2. Auditoría de permisos y seguridad de agentes de IA para SMEs (81.3/100, estable)
+### 2. Auditoría de permisos y seguridad de agentes de IA para SMEs (82.0/100, estable)
 
 SMEs y firmas medianas que ya usan ChatGPT, Copilot o agentes pagan una auditoría fija de 1 semana que mapea herramientas no aprobadas, permisos de datos, fugas y acciones no intencionadas. Reciben un plan priorizado basado en Essential Eight, informe corto y sesión de revisión, con chequeo trimestral opcional.
 
 | Señal de mercado | Fit contigo | Tiempo parcial | Sentimiento | Capital inicial | Horas/sem | Meses a ingreso | Conflicto QFD |
 |---|---|---|---|---|---|---|---|
-| 80 | 86 | 82 | 50 | AUD 500 | 10 | 2 | bajo |
+| 78 | 88 | 84 | 50 | AUD 300 | 10 | 2 | ninguno |
 
-**Cliente:** Firmas de servicios profesionales de 20 a 200 personas, clínicas y empresas con datos de clientes que ya usan ChatGPT o Copilot sin política.. **Modelo de ingreso:** Auditoría fija (AUD 3.000 a 6.000) y suscripción trimestral de revisión (AUD 800 a 1.500).
+**Cliente:** Firmas de 20 a 200 personas en servicios profesionales, finanzas y salud que ya usan IA sin controles. **Modelo de ingreso:** Auditoría fija de 2.000 a 5.000 AUD; chequeo trimestral de 500 a 1.000 AUD
 
-**Por qué ahora:** Aparece 'chatgpt' como etiqueta en alza y el regulador (ATO, OAIC) insiste en que el responsable sigue siendo la organización aunque la IA prepare la información.
+**Por qué ahora:** El uso de ChatGPT y herramientas de IA crece entre pequeñas empresas y el borrador de la ATO recuerda que el contribuyente responde por lo que produce la IA; los controles básicos son una necesidad visible.
 
-**Competencia:** Proveedores de ciberseguridad gestionada y consultoras de Essential Eight que están agregando IA; poca oferta enfocada en agentes y permisos.
+**Competencia:** MSPs y consultoras de ciberseguridad, que rara vez cubren agentes y permisos de herramientas de IA.
 
-**Prueba de validación:** Vender 1 auditoría a precio de lanzamiento en 3 semanas a un contacto cercano o a un MSP; si no hay interés en 10 conversaciones, descartar.
-
-**Primeros pasos (2 semanas):**
-
-1. Definir un checklist de 30 controles (permisos, shadow AI, retención, registro) alineado con Essential Eight
-2. Auditar gratis tu propio stack y un negocio amigo para tener un informe de ejemplo anonimizado
-3. Ofrecer la auditoría a 10 firmas mediante LinkedIn y a proveedores de TI gestionada como canal
-
-**Nota sobre QFD:** Evitar usar metodologías internas o contactos de QFD; basar el marco solo en Essential Eight público y tu experiencia previa.
-
-**Riesgos:** Tema muy cercano a ciberseguridad, donde los clientes prefieren marcas conocidas; Sentimiento de 'ai governance advisory for smes' es débil; Responsabilidad si se omite una fuga
-
-**Evidencia:** [1](https://pattens.com/ato-ai-rd-tax-incentive-compliance-australia/), [2](https://ministers.ag.gov.au/media-centre/australians-gain-greater-visibility-ai-and-automated-decisions-10-12-2026)
-
-### 3. Diagnóstico y hoja de ruta de IA en 2 semanas para SMEs (puerta de entrada a pilotos) (80.7/100, estable)
-
-Dueños de SMEs que quieren usar IA pero no saben por dónde empezar pagan un diagnóstico fijo de 2 semanas que prioriza 3 casos de uso con ahorro estimado, revisa la preparación de datos y entrega un plan de 90 días con riesgos. Se convierte en piloto o en retainer de arquitectura.
-
-| Señal de mercado | Fit contigo | Tiempo parcial | Sentimiento | Capital inicial | Horas/sem | Meses a ingreso | Conflicto QFD |
-|---|---|---|---|---|---|---|---|
-| 78 | 82 | 80 | 58 | AUD 300 | 10 | 2 | ninguno |
-
-**Cliente:** Dueños de SMEs de servicios profesionales, construcción y salud administrativa en Moreton Bay y Brisbane.. **Modelo de ingreso:** Diagnóstico fijo (AUD 2.000 a 4.000), luego piloto o retainer mensual.
-
-**Por qué ahora:** 'Small business' es el término más persistente (7 de 8 semanas) y los temas de adopción y consultoría de IA tienen sentimiento creciente (0,55). Hay oferta pública gratuita de ayuda, lo que obliga a diferenciarse con resultados medidos.
-
-**Competencia:** Programas gratuitos (línea de ayuda de IA para pequeños negocios, centros AI Adopt), agencias de IA y consultores independientes.
-
-**Prueba de validación:** Cobrar un diagnóstico a al menos 1 de 10 negocios entrevistados en 4 semanas; si todos piden solo gratis, replantear.
+**Prueba de validación:** Vender 1 auditoría a precio de lanzamiento a un contacto cercano en 4 semanas.
 
 **Primeros pasos (2 semanas):**
 
-1. Estandarizar un cuestionario de 12 preguntas y una plantilla de informe de 10 páginas
-2. Hacer 3 diagnósticos gratuitos de 30 minutos con dueños locales para refinar el precio
-3. Publicar un caso con ahorro estimado y ofrecer el diagnóstico en grupos de Business Chamber y Moreton Bay
+1. Convertir tu lista de verificación de Essential Eight en una guía de auditoría de agentes de IA de 1 semana
+2. Ofrecer una auditoría gratuita a un negocio conocido para pulir el informe
+3. Publicar un artículo corto con 5 riesgos de agentes de IA en SMEs
 
-**Nota sobre QFD:** Clientes privados sin relación con QFD.
+**Nota sobre QFD:** Sin relación con QFD si no usas materiales, contactos ni conocimiento interno; usa solo marcos públicos como Essential Eight.
 
-**Riesgos:** Competencia de asistencia pública gratuita; Dueños de SMEs sensibles al precio; Riesgo de quedar como informe sin ejecución
+**Riesgos:** Los clientes pequeños subestiman el riesgo y no pagan por prevención; Responsabilidad si se omite un hallazgo: limitar el alcance en el contrato
 
-**Evidencia:** [1](https://www.sunshinecoastnews.com.au/2026/04/28/coast-businesses-eye-2032-olympic-opportunities/), [2](https://blog.mean.ceo/small-business-trends-december-2026/)
+**Evidencia:** [1](https://privacy108.com.au/insights/ai-news-in-case-you-missed-it-december-2026/), [2](https://pattens.com/ato-ai-rd-tax-incentive-compliance-australia/)
 
-### 4. Arquitecto de IA fraccional para startups y scaleups (79.2/100, estable)
-
-Startups de IA con financiación temprana contratan 8 a 16 horas al mes de arquitectura: diseño de agentes, seguridad, identidad, cumplimiento y plan de nube en AWS o Azure, para pasar de prototipo a producción. Se entrega con revisiones, documentos de decisiones y apoyo a due diligence de clientes empresariales.
-
-| Señal de mercado | Fit contigo | Tiempo parcial | Sentimiento | Capital inicial | Horas/sem | Meses a ingreso | Conflicto QFD |
-|---|---|---|---|---|---|---|---|
-| 72 | 90 | 68 | 55 | AUD 200 | 10 | 2 | bajo |
-
-**Cliente:** Startups de IA seed o pre seed en Brisbane y Australia que venden a empresas, bancos o gobierno.. **Modelo de ingreso:** Retainer mensual (AUD 2.000 a 4.000 por 8 a 16 horas).
-
-**Por qué ahora:** Más de 500 startups de IA postularon al acelerador con bancos, lo que muestra muchas empresas que necesitan pasar a producción empresarial. Aceleradoras y comunidades de fundadores (Build Club, UQ ilab) dan canales de entrada.
-
-**Competencia:** Fractional CTOs, consultoras boutique y freelancers técnicos.
-
-**Prueba de validación:** Vender una revisión de arquitectura de pago a 1 startup en 4 semanas; sin interés tras 10 conversaciones, reformular el segmento.
-
-**Primeros pasos (2 semanas):**
-
-1. Definir tres paquetes (revisión de arquitectura, preparación de due diligence, retainer)
-2. Asistir a eventos de Build Club y aceleradoras de Brisbane para conocer 10 fundadores
-3. Ofrecer una revisión de arquitectura de 3 horas a precio inicial a 3 startups
-
-**Nota sobre QFD:** No ofrecer a proveedores que licitan a QFD ni a startups de emergencias en las que tu rol influya; declarar la actividad secundaria.
-
-**Riesgos:** Retainers consumen horas de forma impredecible, difícil con 10 a 15 horas semanales; Pocas startups pagan tarifas altas antes de levantar capital; Posible choque de horarios con tu empleo
-
-**Evidencia:** [1](https://www.stoneandchalk.com.au/media-centre/australias-biggest-banks-open-their-doors-to-twelve-homegrown-ai-innovators), [2](https://www.ai.gov.au/buy-australian-ai-partnership-program)
-
-### 5. Kit de debida diligencia de seguridad y gobernanza de IA para startups que venden a bancos (77.0/100, nueva)
+### 3. Kit de debida diligencia de seguridad y gobernanza de IA para startups que venden a bancos (81.8/100, subiendo)
 
 Startups de IA que apuntan a bancos y aseguradoras pagan un paquete fijo que prepara respuestas a cuestionarios de proveedor, mapa de controles (Essential Eight, privacidad, CDR cuando aplique), registro de supervisión humana y evidencias de arquitectura. Se entrega remoto en 2 a 3 semanas, aprovechando tu experiencia en Citibank, TransUnion y bancos australianos.
 
 | Señal de mercado | Fit contigo | Tiempo parcial | Sentimiento | Capital inicial | Horas/sem | Meses a ingreso | Conflicto QFD |
 |---|---|---|---|---|---|---|---|
-| 70 | 88 | 70 | 50 | AUD 300 | 10 | 3 | bajo |
+| 80 | 92 | 78 | 50 | AUD 300 | 12 | 3 | ninguno |
 
-**Cliente:** Startups de IA seed y Serie A en Australia con producto probado que venden o quieren vender a banca, seguros y fintech.. **Modelo de ingreso:** Paquete fijo (AUD 3.000 a 6.000) y suscripción de mantenimiento de evidencias.
+**Cliente:** Startups de IA australianas en cohortes de aceleradoras con bancos y aseguradoras, y las que apuntan a ANZ, CBA, NAB y Westpac. **Modelo de ingreso:** Paquete fijo de 4.000 a 9.000 AUD; actualizaciones anuales
 
-**Por qué ahora:** Doce startups de IA fueron elegidas para un programa de ocho semanas con ANZ, CBA, NAB y Westpac, con enfoque en fraude, ciberseguridad y cumplimiento; el programa de 2027 comienza el 1 de febrero. Las seleccionadas y las que no lo lograron necesitan documentación que supere la diligencia de bancos.
+**Por qué ahora:** Doce empresas de IA fueron seleccionadas para un programa con ANZ, CBA, NAB y Westpac, y la siguiente fase corre del 1 de febrero al 25 de marzo de 2027; los demás postulantes necesitan prepararse para la debida diligencia.
 
-**Competencia:** Consultoras de riesgo grandes, plataformas de cumplimiento automatizado (Vanta, Drata) y abogados tecnológicos.
+**Competencia:** Consultoras de riesgo grandes (demasiado caras para startups) y plantillas genéricas de SOC 2. Tu mezcla de banca y agentes es rara.
 
-**Prueba de validación:** Conseguir 1 startup que pague un pre diagnóstico de AUD 800 en 4 semanas; si ninguna paga tras 10 conversaciones, integrar la oferta al retainer fraccional.
+**Prueba de validación:** Llamadas con 10 fundadores; meta 2 interesados con presupuesto y 1 venta en 6 semanas.
 
 **Primeros pasos (2 semanas):**
 
-1. Armar un cuestionario modelo de debida diligencia bancaria con respuestas guía
-2. Contactar a 10 startups de la cohorte y de Stone & Chalk por LinkedIn con una revisión gratuita de 20 minutos
-3. Preguntar a Build Club y aceleradoras si aceptan un taller sobre due diligence de bancos
+1. Construir un kit con 60 preguntas típicas de cuestionario bancario y mapa de controles
+2. Escribir a las 12 empresas seleccionadas y a otras postulantes para ofrecer una revisión gratuita de 30 minutos
+3. Publicar un caso en LinkedIn para atraer a fundadores de IA
 
-**Nota sobre QFD:** Evitar startups que vendan a emergencias o a QFD; no usar material de empleos anteriores protegido por confidencialidad.
+**Nota sobre QFD:** No usar información de clientes anteriores ni de QFD; usar solo experiencia general y marcos públicos.
 
-**Riesgos:** Compradores bancarios exigen certificaciones (SOC 2, ISO 27001) que no entregas; Pocas startups con presupuesto; Ciclo de decisión más largo que SMEs
+**Riesgos:** Mercado pequeño y concentrado; Se necesitan relaciones de confianza; Los bancos pueden desconfiar de evidencias de un solo asesor
 
 **Evidencia:** [1](https://www.mlex.com/mlex/artificial-intelligence/articles/2564597), [2](https://www.stoneandchalk.com.au/media-centre/australias-biggest-banks-open-their-doors-to-twelve-homegrown-ai-innovators), [3](https://www.ai.gov.au/buy-australian-ai-partnership-program)
 
-### 6. Paquete de política de IA y divulgación de decisiones automatizadas para ONGs (75.6/100, estable)
+### 4. Diagnóstico y hoja de ruta de IA en 2 semanas para SMEs (puerta de entrada a pilotos) (79.2/100, estable)
+
+Dueños de SMEs que quieren usar IA pero no saben por dónde empezar pagan un diagnóstico fijo de 2 semanas que prioriza 3 casos de uso con ahorro estimado, revisa la preparación de datos y entrega un plan de 90 días con riesgos. Se convierte en piloto o en retainer de arquitectura.
+
+| Señal de mercado | Fit contigo | Tiempo parcial | Sentimiento | Capital inicial | Horas/sem | Meses a ingreso | Conflicto QFD |
+|---|---|---|---|---|---|---|---|
+| 74 | 82 | 82 | 50 | AUD 300 | 10 | 2 | ninguno |
+
+**Cliente:** Dueños de SMEs de 10 a 100 empleados en servicios profesionales, construcción, administración y hospitalidad en Moreton Bay y Brisbane. **Modelo de ingreso:** Diagnóstico fijo de 2.000 a 4.000 AUD; luego piloto o retainer mensual
+
+**Por qué ahora:** La adopción de IA en SMEs sube y NAB y el National AI Centre impulsan la capacitación, pero los dueños piden ayuda práctica para priorizar.
+
+**Competencia:** Muchas agencias y consultoras de IA, además de servicios gratuitos como el AI Information Line de SMEC AI; hay que diferenciarse por rigor y riesgo.
+
+**Prueba de validación:** Cerrar 1 diagnóstico pagado entre 10 conversaciones en 4 semanas.
+
+**Primeros pasos (2 semanas):**
+
+1. Definir una plantilla de diagnóstico y una hoja de cálculo de ahorro estimado
+2. Asistir a un evento de Build Club o del Brisbane AI meetup y conseguir 5 conversaciones
+3. Ofrecer 2 diagnósticos a precio de lanzamiento
+
+**Nota sobre QFD:** Clientes del sector privado sin relación con QFD.
+
+**Riesgos:** Mercado saturado con ofertas gratuitas; Ciclos de decisión lentos en dueños ocupados
+
+### 5. Arquitecto de IA fraccional para startups y scaleups (78.5/100, estable)
+
+Startups de IA con financiación temprana contratan 8 a 16 horas al mes de arquitectura: diseño de agentes, seguridad, identidad, cumplimiento y plan de nube en AWS o Azure, para pasar de prototipo a producción. Se entrega con revisiones, documentos de decisiones y apoyo a due diligence de clientes empresariales.
+
+| Señal de mercado | Fit contigo | Tiempo parcial | Sentimiento | Capital inicial | Horas/sem | Meses a ingreso | Conflicto QFD |
+|---|---|---|---|---|---|---|---|
+| 76 | 86 | 72 | 50 | AUD 200 | 12 | 3 | bajo |
+
+**Cliente:** Startups de IA de Brisbane y Australia en etapa semilla, equipos de aceleradoras (UQ ilab, QUT, Build Club). **Modelo de ingreso:** Retainer mensual de 1.500 a 3.500 AUD
+
+**Por qué ahora:** Hay más de 500 postulaciones al acelerador con bancos y cohortes activas en UQ y QUT; los equipos técnicos jóvenes carecen de arquitectura empresarial.
+
+**Competencia:** Freelancers CTO, consultoras boutique y fractional CTOs en Sydney y Melbourne.
+
+**Prueba de validación:** Llamada de diagnóstico gratuita con 5 startups; meta 1 contrato de 3 meses.
+
+**Primeros pasos (2 semanas):**
+
+1. Redactar una oferta de 8 horas al mes con entregables claros
+2. Presentarte a mentores y programas de UQ ilab y QUT Foundry como asesor
+3. Conseguir 1 cliente piloto de 3 meses
+
+**Nota sobre QFD:** Evitar startups de emergencias o que vendan a QFD; declarar la actividad secundaria.
+
+**Riesgos:** Los retainers requieren disponibilidad que choca con tu horario; Startups con poco presupuesto; Evitar conflicto de horarios con el trabajo principal
+
+**Evidencia:** [1](https://www.stoneandchalk.com.au/media-centre/australias-biggest-banks-open-their-doors-to-twelve-homegrown-ai-innovators), [2](https://ventures.uq.edu.au/)
+
+### 6. Preparación de evidencias de I+D (RDTI) y subvenciones de IA para pequeñas empresas, en alianza con asesores (77.3/100, subiendo)
+
+Startups y SMEs que construyen IA a medida pagan un paquete fijo para documentar la incertidumbre técnica, el registro de experimentos y la arquitectura que exige el RDTI, trabajando como subcontratista de asesores fiscales registrados. Raúl no da consejo fiscal; aporta la evidencia técnica.
+
+| Señal de mercado | Fit contigo | Tiempo parcial | Sentimiento | Capital inicial | Horas/sem | Meses a ingreso | Conflicto QFD |
+|---|---|---|---|---|---|---|---|
+| 80 | 78 | 76 | 42 | AUD 200 | 10 | 3 | ninguno |
+
+**Cliente:** Asesores fiscales y contadores de startups tecnológicas, y startups de software de 3 a 30 personas. **Modelo de ingreso:** Paquete fijo de 2.500 a 6.000 AUD por empresa, o tarifa por proyecto a asesores
+
+**Por qué ahora:** RDTI es el término de mayor crecimiento en la ventana; el plazo de registro del 30 de abril de 2027 para el ejercicio 2026 y el borrador de la ATO sobre IA hacen valiosa la evidencia técnica verificada por humanos.
+
+**Competencia:** Consultoras de RDTI y boutiques fiscales; tu ventaja es el lado técnico y de arquitectura, no el fiscal.
+
+**Prueba de validación:** Una alianza con 1 asesor y 1 proyecto pagado antes de marzo de 2027.
+
+**Primeros pasos (2 semanas):**
+
+1. Armar una plantilla de registro de experimentos e incertidumbre técnica para proyectos de IA
+2. Contactar a 10 contadores o asesores RDTI en Brisbane para proponer una alianza de subcontrato
+3. Ofrecer un piloto a una startup antes del plazo de abril de 2027
+
+**Nota sobre QFD:** Sector privado; sin relación con QFD.
+
+**Riesgos:** Cercanía al asesoramiento fiscal: mantener el rol técnico y trabajar con asesores registrados; La reforma desde julio de 2028 y el sentimiento mixto; Los asesores controlan el canal
+
+**Evidencia:** [1](https://www.mywebteam.com.au/blog/funding-software-development-rnd-incentives/), [2](https://www.ato.gov.au/about-ato/new-legislation/in-detail/businesses/tax-reform-better-targeting-the-research-and-development-tax-incentive), [3](https://www.ato.gov.au/businesses-and-organisations/income-deductions-and-concessions/incentives-and-concessions/research-and-development-tax-incentive/eligibility-for-the-r-d-tax-incentive), [4](https://pattens.com/ato-ai-rd-tax-incentive-compliance-australia/)
+
+### 7. Paquete de política de IA y divulgación de decisiones automatizadas para ONGs (73.8/100, bajando)
 
 ONGs y organizaciones pequeñas que usan IA sin políticas pagan un precio fijo por política de IA, inventario de herramientas y texto de divulgación de privacidad. Se entrega remoto con plantillas propias, una sesión de revisión y un informe corto de brechas frente a la guía NAIC y el Voluntary AI Safety Standard.
 
 | Señal de mercado | Fit contigo | Tiempo parcial | Sentimiento | Capital inicial | Horas/sem | Meses a ingreso | Conflicto QFD |
 |---|---|---|---|---|---|---|---|
-| 66 | 78 | 84 | 40 | AUD 200 | 8 | 2 | bajo |
+| 60 | 76 | 88 | 35 | AUD 100 | 8 | 2 | bajo |
 
-**Cliente:** ONGs, entidades benéficas y organizaciones comunitarias pequeñas en Queensland.. **Modelo de ingreso:** Paquete fijo (AUD 1.200 a 2.500); posible convenio con redes de ONGs.
+**Cliente:** ONGs y organizaciones comunitarias de 10 a 100 personas en Queensland. **Modelo de ingreso:** Paquete fijo de 1.200 a 2.500 AUD
 
-**Por qué ahora:** La regla de divulgación del 10 de diciembre aplica también a ONGs cubiertas por la Privacy Act, pero el sentimiento del sector comunitario es muy bajo (0,05), con presupuestos ajustados.
+**Por qué ahora:** La obligación de divulgación aplica desde diciembre, pero el sector comunitario tiene sentimiento bajo (0,05) y poca capacidad de pago.
 
-**Competencia:** Plantillas gratuitas de redes de ONGs, voluntarios de empresas y asesores pro bono.
+**Competencia:** Plantillas gratuitas y servicios pro bono de redes de ONGs.
 
-**Prueba de validación:** Lograr 1 pago o carta de intención de una ONG en 4 semanas; si ofrecen solo trabajo gratis, bajar a canal de plantillas o descartar.
+**Prueba de validación:** Vender 1 paquete a una ONG en 6 semanas.
 
 **Primeros pasos (2 semanas):**
 
-1. Adaptar la plantilla del sprint de privacidad a ONGs con precio reducido
-2. Contactar 2 redes de ONGs de Queensland para ofrecer un taller de 45 minutos
-3. Ofrecer un caso piloto a una ONG de tu círculo a cambio de testimonio
+1. Convertir la plantilla del sprint en una versión reducida para ONGs
+2. Ofrecer 2 paquetes a ONGs de Moreton Bay a precio de lanzamiento
+3. Pedir un testimonio y una referencia
 
-**Nota sobre QFD:** Evitar ONGs de emergencia o con vínculo con QFD o agencias estatales; declarar la actividad.
+**Nota sobre QFD:** Evitar ONGs vinculadas a servicios de emergencia o con financiación de QFD; declarar la actividad.
 
-**Riesgos:** Poca capacidad de pago; Muchas ONGs pueden estar bajo el umbral de la ley; Ciclos de decisión por junta
+**Riesgos:** Poca capacidad de pago; Mejor tratarlo como variante del sprint principal que como producto aparte; Algunas ONGs financiadas por gobierno elevan el conflicto potencial
 
 **Evidencia:** [1](https://ministers.ag.gov.au/media-centre/australians-gain-greater-visibility-ai-and-automated-decisions-10-12-2026)
 
-### 7. Cumplimiento y datos del consumidor (CDR, Open Banking) como servicio para pequeñas fintech (70.8/100, estable)
+### 8. Talleres prácticos de agentes de IA para dueños de SMEs y ONGs en Brisbane (73.1/100, estable)
 
-Pequeñas fintech y empresas de datos que quieren usar CDR o cumplir auditorías de seguridad pagan revisiones de arquitectura, mapeo de controles y automatización de evidencias. Se entrega como sprint de 2 a 4 semanas con documentación y automatización.
-
-| Señal de mercado | Fit contigo | Tiempo parcial | Sentimiento | Capital inicial | Horas/sem | Meses a ingreso | Conflicto QFD |
-|---|---|---|---|---|---|---|---|
-| 60 | 84 | 58 | 48 | AUD 300 | 10 | 4 | ninguno |
-
-**Cliente:** Fintech pequeñas, empresas de datos y proveedores que buscan acreditación o auditorías.. **Modelo de ingreso:** Sprint fijo (AUD 4.000 a 8.000) y retainer de evidencias.
-
-**Por qué ahora:** Los bancos están abriendo la puerta a startups de cumplimiento y riesgo con IA; hay más actividad de compradores financieros, aunque el mercado de CDR sigue siendo pequeño.
-
-**Competencia:** Consultoras de riesgo grandes, ofertas de CDR de proveedores de datos y plataformas de cumplimiento.
-
-**Prueba de validación:** Conseguir 3 conversaciones de descubrimiento en 3 semanas con fintech pequeñas; sin interés, fusionar con el kit de bancos.
-
-**Primeros pasos (2 semanas):**
-
-1. Actualizar tu mapa de controles CDR y de seguridad con casos anonimizados
-2. Contactar 10 fundadores de fintech por LinkedIn
-3. Explorar canal con la oferta de debida diligencia para startups que venden a bancos
-
-**Nota sobre QFD:** Sin relación con QFD.
-
-**Riesgos:** Mercado angosto; Ciclos largos de venta; Confusión con el nuevo kit para bancos; podría fusionarse con él
-
-**Evidencia:** [1](https://www.mlex.com/mlex/artificial-intelligence/articles/2564597)
-
-### 8. Preparación de evidencias de I+D (RDTI) y subvenciones de IA para pequeñas empresas, en alianza con asesores (70.4/100, subiendo)
-
-Startups y SMEs que construyen IA a medida pagan un paquete fijo para documentar la incertidumbre técnica, el registro de experimentos y la arquitectura que exige el RDTI, trabajando como subcontratista de asesores fiscales registrados. Raul no da consejo fiscal; aporta la evidencia técnica.
+Dueños de pequeños negocios y gerentes de ONGs pagan por un taller presencial de medio día donde construyen un asistente o agente simple para su administración y se llevan una política de uso responsable. Se vende por asiento y en paquetes para equipos, luego en curso online.
 
 | Señal de mercado | Fit contigo | Tiempo parcial | Sentimiento | Capital inicial | Horas/sem | Meses a ingreso | Conflicto QFD |
 |---|---|---|---|---|---|---|---|
-| 66 | 72 | 66 | 38 | AUD 200 | 8 | 3 | ninguno |
+| 68 | 74 | 70 | 55 | AUD 600 | 10 | 3 | ninguno |
 
-**Cliente:** Asesores fiscales y contadores con clientes de software e IA; startups con gasto en desarrollo.. **Modelo de ingreso:** Paquete fijo por cliente (AUD 2.000 a 5.000) o tarifa por hora a asesores aliados.
+**Cliente:** Dueños de SMEs y ONGs en Moreton Bay y Brisbane; cámaras de comercio y consejos locales. **Modelo de ingreso:** Entradas de 150 a 300 AUD por asiento; paquetes de equipo de 1.500 a 3.000 AUD
 
-**Por qué ahora:** RDTI es la etiqueta con más alza del período (5 vs 0) y el plazo de registro del año terminado el 30 de junio de 2026 es el 30 de abril de 2027. La ATO advierte sobre material de IA sin verificar, y el Industry Growth Program cerró el 11 de diciembre, lo que empuja hacia el RDTI como vía de financiación.
+**Por qué ahora:** Educación y capacitación sube localmente (de 4 a 12 menciones) y NAB con el National AI Centre impulsan la capacitación; sin embargo, el término training aparece en descenso en el historial.
 
-**Competencia:** Consultoras especializadas en I+D (grandes y boutique), contadores tradicionales y plataformas de reclamos.
+**Competencia:** Capacitación gratuita o subsidiada de NAB, National AI Centre y cámaras de comercio, además de muchos cursos online.
 
-**Prueba de validación:** Conseguir 1 asesor que te contrate una pieza de evidencia técnica en 6 semanas; si no, descartar.
-
-**Primeros pasos (2 semanas):**
-
-1. Crear una plantilla de registro de experimentos e incertidumbre técnica alineada con la guía del AusIndustry
-2. Contactar a 5 asesores fiscales boutique en Brisbane para una alianza de subcontratación
-3. Escribir un artículo corto sobre evidencia técnica de IA para el RDTI
-
-**Nota sobre QFD:** Sin relación con QFD; evitar proyectos de emergencias.
-
-**Riesgos:** Riesgo regulatorio: no ofrecer consejo fiscal registrado; Cambios del presupuesto sobre el incentivo, con sentimiento mixto; Dependencia de asesores aliados
-
-**Evidencia:** [1](https://www.mywebteam.com.au/blog/funding-software-development-rnd-incentives/), [2](https://pattens.com/ato-ai-rd-tax-incentive-compliance-australia/), [3](https://www.industry.gov.au/science-technology-and-innovation/industry-innovation/industry-growth-program)
-
-### 9. Paquete de flujos de IA para firmas de contabilidad y bookkeeping (70.0/100, estable)
-
-Pequeñas firmas de contabilidad y bookkeeping pagan por un paquete de flujos con agentes (conciliación, recolección de documentos, preparación de BAS con revisión humana) más una política de uso de IA y controles de privacidad. Se entrega como implementación fija de 2 a 3 semanas sobre Xero o Dext, y luego una suscripción de mantenimiento.
-
-| Señal de mercado | Fit contigo | Tiempo parcial | Sentimiento | Capital inicial | Horas/sem | Meses a ingreso | Conflicto QFD |
-|---|---|---|---|---|---|---|---|
-| 68 | 68 | 65 | 45 | AUD 500 | 12 | 3 | ninguno |
-
-**Cliente:** Firmas de contabilidad y bookkeepers de 2 a 20 personas en Brisbane y Queensland.. **Modelo de ingreso:** Implementación fija (AUD 3.000 a 6.000) y mantenimiento mensual (AUD 300 a 800).
-
-**Por qué ahora:** La guía borrador de la ATO del 25 de noviembre de 2026 recuerda que el contribuyente responde por la información preparada con IA, lo que crea demanda de controles y revisión humana en firmas contables.
-
-**Competencia:** Herramientas nativas de Xero, Dext y Hubdoc con IA; consultores de Xero; startups de contabilidad con IA.
-
-**Prueba de validación:** Conseguir 1 firma que pague un piloto en 6 semanas o descartar.
+**Prueba de validación:** Llenar 8 asientos pagados en un taller piloto en 6 semanas.
 
 **Primeros pasos (2 semanas):**
 
-1. Entrevistar a 5 bookkeepers sobre sus 3 tareas más lentas
-2. Construir un flujo demo de recolección de documentos con revisión humana
-3. Ofrecer un piloto con descuento a una firma pequeña
+1. Diseñar un taller piloto de 3 horas con un agente simple con Claude
+2. Proponer el taller a una cámara de comercio de Moreton Bay
+3. Cobrar una entrada simbólica al primer taller para validar la disposición a pagar
 
-**Nota sobre QFD:** Sin vínculo con gobierno ni emergencias.
+**Nota sobre QFD:** Sector privado; evita convocar a empleados de QFD.
 
-**Riesgos:** Plataformas incorporan IA gratis; Contadores desconfían de agentes sin validación; Responsabilidad profesional por errores en BAS
-
-**Evidencia:** [1](https://pattens.com/ato-ai-rd-tax-incentive-compliance-australia/)
+**Riesgos:** Competencia subsidiada o gratuita; Ingreso por hora bajo; Requiere presencia en fines de semana
 
 ## Tendencias de emprendimiento en Brisbane (todos los sectores)
 
-En Brisbane y SEQ lo que más se mueve es la gastronomía de barrio (restaurantes, bares satélite de cervecerías, marcas que pasan del mercado al local) y la formación en IA para dueños de negocios, que sube con talleres pagados y programas con apoyo estatal. Las pymes sienten la presión de la inflación y del gasto débil, así que buscan ahorrar tiempo y cumplir normas con menos personal. Brisbane 2032 y el corredor de Moreton Bay (más de 33.500 empresas) siguen empujando la demanda de proveedores y servicios locales. El ecosistema de startups está activo, con comunidades de IA, pre-aceleradoras y noches de pitch, aunque los fondos para pymes que quieran comprar IA son escasos. Construcción, propiedad y transporte casi no aparecen en la evidencia de este período.
+En Brisbane y SEQ lo que más se mueve es la gastronomía de barrio, con muchas aperturas (cafés, panaderías, bares de cervecerías, vinotecas suburbanas) y operadores de Melbourne que llegan a la ciudad. La formación y el ecosistema de fundadores también crecen: talleres de IA de pago, preaceleradoras de UQ y QUT, y noches de pitch. Las pymes sienten presión por costos, consumo débil y falta de personal, pero buscan apoyo en IA, y los programas públicos (turismo, manufactura, Moreton Bay) abren canales de venta. Brisbane 2032 sigue abriendo la puerta a proveedores pequeños, con grupos prioritarios como pymes, empresas sociales y negocios regionales. Propiedad y oficios casi no aparecen en esta ventana.
 
 | Tema | Sector | Fuerza | Momento | Sentimiento | Qué está pasando | Oportunidad a tiempo parcial | Capital inicial | Ventaja con tus skills | Evidencia |
 |---|---|---|---|---|---|---|---|---|---|
-| **Gastronomía de barrio y marcas multisede** | Gastronomía y hospitalidad | 82 | subiendo | positivo | Siguen las aperturas en Brisbane: Gelato Messina y Shadow Baking en Racecourse Road, Pici en New Farm, Grill Osaka en South Bank. Las cervecerías abren bares satélite en Wilston y Woolloongabba, un sando cafe de Sunnybank agotó producto en horas y Jane Scrolls pasó de puesto de mercado a local en Coorparoo. También entran operadores de Melbourne. Gasto local fuerte en nichos, crecimiento de suburbios y consumidores que quieren apoyar lo local. Aun así hay costos altos y preocupaciones de sostenibilidad en el rubro. | Marca de comida de nicho (panadería, postres o sandos) vendida en mercados y por preventa online, para validar demanda antes de arrendar un local. | AUD 4,000 | baja | [1](https://www.indailyqld.com.au/theweekendedition-brisbane/food-drink/2026/12/08/pavement-whispers-december-8-2026), [2](https://www.indailyqld.com.au/theweekendedition-brisbane/food-drink/2026/12/09/best-new-bars-brisbane-2026), [3](https://www.indailyqld.com.au/theweekendedition-brisbane/best-of/2026/12/02/best-new-cafes-brisbane-2026) |
-| **Formación en IA para dueños de negocios, ONG y clínicas** | Educación y formación | 72 | subiendo | positivo | Hay talleres pagados de IA en Brisbane, como Amplify AI en South Brisbane (A$199, con transmisión en vivo) y el taller del National AI Centre para líderes de negocio. Programas estatales como el de IA para turismo también incluyen cursos y coaching. Las pymes quieren ahorrar tiempo con poco personal. La guía de NSW advierte sobre precisión y privacidad, y esas dudas piden formación práctica. | Talleres de medio día y plantillas de flujos de trabajo con IA para dueños de pymes y ONG, por rubro (cafés, clínicas, oficios), con cupos pequeños. | AUD 1,000 | alta | [1](https://luma.com/amplifyai1), [2](https://www.ai.gov.au/news-and-insights/events/ai-business-leaders-brisbane), [3](https://smallbusiness.nsw.gov.au/help/common-questions/can-artificial-intelligence-help-your-business) |
-| **Proveedores pequeños para Brisbane 2032** | Turismo y eventos | 68 | estable | positivo | Brisbane 2032 prioriza como proveedores a pymes, empresas sociales, negocios de pueblos originarios, liderados por mujeres, de personas con discapacidad y regionales. Empresas de la Sunshine Coast ya se posicionan para ofertar. Los Juegos son en 2032 y los compromisos de compra ya están publicados. Quien se registre y gane experiencia temprano tendrá ventaja. | Servicio de preparación de ofertas y registro de proveedores para pymes pequeñas, con plantillas y revisión de requisitos. | AUD 800 | media | [1](https://www.olympics.com/en/brisbane-2032/the-committee/partners-sponsors-and-suppliers/procurement), [2](https://www.sunshinecoastnews.com.au/2026/04/28/coast-businesses-eye-2032-olympic-opportunities/), [3](https://www.robertson-scannell.com.au/news/quarterly-economic-update-december-2026/) |
-| **Moreton Bay como corredor de crecimiento** | Otros | 68 | estable | positivo | Moreton Bay ya tiene más de 33.500 empresas, más de 176.000 empleos y un PIB regional de A$26.880 millones. La iniciativa Business Boost capacitará a unas 1.500 empresas en marketing digital, café, arriendos comerciales y agroturismo. Está planeado un hotel 5 estrellas en North Lakes. Crecimiento poblacional en los suburbios del norte, apoyo municipal y gasto de infraestructura rumbo a 2032. | Servicios locales para negocios de Moreton Bay: marketing digital, reservas y reportes simples para cafés, tiendas y agroturismo. | AUD 1,200 | media | [1](https://www.moretonbay.qld.gov.au/files/assets/public/v/1/services/annual-report/annual-report-2025-26/annual-report-2025-26-introduction.pdf), [2](https://www.moretonbay.qld.gov.au/Services/Business-Investment/Business-Programs/Business-Boost-Initiative), [3](https://www.mustdobrisbane.com/features/openings-get-excited-2026) |
-| **Presión de costos y cumplimiento en pymes** | Servicios profesionales | 64 | subiendo | negativo | La inflación y los costos crecientes son el principal obstáculo de las pymes, junto con el gasto débil del consumidor y la falta de personal. El empleo en Queensland sigue firme, pero el crecimiento de puestos se desacelera. Los dueños dudan sobre privacidad y precisión de la IA. Márgenes ajustados, desaceleración laboral y más atención a la IA responsable. | Paquete de políticas de uso de IA y privacidad, más una revisión simple de costos, para pymes de 5 a 30 personas. | AUD 600 | alta | [1](https://community.constantcontact.com/apac-franchisesmb/post/small-business-now-holiday-2026-QAZRdFUX08AyMOF), [2](https://www.robertson-scannell.com.au/news/quarterly-economic-update-december-2026/), [3](https://smallbusiness.nsw.gov.au/help/common-questions/can-artificial-intelligence-help-your-business) |
-| **Agentes de IA y automatización para pymes de Brisbane** | Tecnología e IA | 62 | estable | mixto | Ya existen consultoras locales de IA que venden integración a pymes (por ejemplo Advancer Group), por lo que el nicho se está llenando. No hay una subvención nacional abierta para que una pyme de servicios compre automatización. Queensland anunció un programa de IA de 10 millones, sin página de solicitud encontrada. Un informe de ANZ indica que muchos compradores aceptan marketing con IA. Inflación y falta de personal empujan a automatizar. Con la oferta ya llena, hace falta especializarse. | Automatizaciones de nicho a precio fijo (reservas, cotizaciones, respuestas a clientes) para un solo rubro local, con pago mensual de mantenimiento. | AUD 1,500 | alta | [1](https://www.facebook.com/advancergroup/), [2](https://truespeak.io/blog/government-grants-for-ai-in-australia-2026) |
-| **Comunidades de constructores de IA y circuito de startups** | Tecnología e IA | 60 | estable | positivo | Hay mucha actividad: YOW! Brisbane (7 a 9 de diciembre), AWS Startup Dev Day, Brisbane AI Developers (unos 584 miembros), Queensland AI Hub con pre-aceleradora, TEN13 Touchdown y un bootcamp de IA de A$314. Tracxn cuenta dos unicornios en Brisbane. El interés en agentes de IA y el respaldo estatal mantienen el circuito vivo, con acceso barato a contactos e inversionistas. | Boletín o directorio de eventos, becas y programas para fundadores de Brisbane, con monetización por patrocinio. | AUD 300 | alta | [1](https://dev.events/meetups/OC/AU/ai), [2](https://startups.aws.com/events/aws-startup-dev-day-brisbane), [3](https://qldaihub.com/programs/) |
-| **IA para manufactureros de Queensland (AI Adopt Uplift)** | Manufactura | 56 | estable | positivo | El Gobierno de Queensland y ARM Hub financian A$750.000 para que fabricantes encuentren dónde aplicar IA. Hay hojas de ruta hasta fines de 2026 y proyectos principales en 2027. La fecha de cierre de las expresiones de interés tiene fuentes contradictorias. Dinero público para adopción de IA y presión por productividad. | Subcontratar a consultoras del programa para análisis de datos de producción y tableros simples para fabricantes pequeños. | AUD 1,000 | alta | [1](https://anz.peoplemattersglobal.com/news/ai-and-emerging-tech/queensland-invests-adollar750000-to-build-manufacturing-workforce-ai-skills-52436), [2](https://www.business.qld.gov.au/industries/manufacturing-retail/manufacturing/grant-programs/ai-uplift) |
-| **IA para operadores de turismo de Queensland** | Turismo y eventos | 48 | estable | positivo | El Queensland Tourism AI Adoption Program da a 130 operadores informes, biblioteca de cursos y coaching hasta 2027, valorado en más de A$1.800 por negocio. Respaldo estatal y temporada alta antes de los Juegos. | Auditorías de preparación para IA y plantillas de respuesta a reseñas para operadores turísticos pequeños. | AUD 700 | media | [1](https://www.tourismtribe.com/programs/qld-tourism-ai/) |
-| **Comercio minorista: mercados, pop ups y presión de ventas** | Comercio y ecommerce | 48 | estable | mixto | El Brisbane Christmas Marketplace en Bowen Hills tiene inscripción de vendedores abierta. Shopify sitúa a Brisbane tercera en compras de Black Friday y Cyber Monday. Las pymes ven la Navidad como clave para empezar bien el año, con consumo débil. Pico navideño y deseo de comprar local, con costos altos para locales físicos. | Marca de productos hechos localmente vendida en mercados y en una tienda online simple, con anuncios segmentados por suburbio. | AUD 2,500 | media | [1](https://www.eventbrite.com/e/brisbane-christmas-marketplace-small-business-expo-2026-tickets-2004374368693?aff=ebdssbdestsearch), [2](https://insidesmallbusiness.com.au/), [3](https://community.constantcontact.com/apac-franchisesmb/post/small-business-now-holiday-2026-QAZRdFUX08AyMOF) |
-| **Subvenciones y apoyo público para fundadores** | Finanzas | 44 | estable | mixto | Advance Queensland ofrece subvenciones pareadas de A$50.000 a 200.000 para startups lideradas por mujeres (1 a 3 con inversionistas), además de programas de preparación para inversión. QUT ofrece una beca de A$24.000 para estudiantes (cierre 11 de enero de 2027). Las fechas de cierre se contradicen entre fuentes. Hay dinero estatal para rondas tempranas, pero con requisitos de elegibilidad estrictos. | Servicio de redacción de solicitudes y verificación de elegibilidad para fundadores que postulan a programas estatales y universitarios. | AUD 300 | media | [1](https://advance.qld.gov.au/programs-funds/entrepreneurs-and-startups), [2](https://advance.qld.gov.au/open-grants), [3](https://advance.qld.gov.au/grants/open-grants) |
+| **Gastronomía de barrio y marcas multisede** | Gastronomía y hospitalidad | 84 | subiendo | positivo | Brisbane tuvo una ola de aperturas: un Gelato Messina y Shadow Baking en Racecourse Road, Kürtősh abrió su segunda tienda en Chermside, bares satélite de cervecerías en Wilston y Woolloongabba, una vinoteca en Bridgeman Downs y un café de sándwiches japoneses en Sunnybank que se agotó en horas. Jane Scrolls pasó de puesto de mercado a local en Coorparoo. Crecimiento de población en suburbios, demanda de lugares locales y llegada de operadores de Melbourne. Persisten dudas de sostenibilidad del sector. | Marca de comida de nicho que parte en mercados y pop ups (por ejemplo, panadería o postres especializados) y vende por preventa online antes de abrir local. Se puede arrancar con cocina compartida y pocos fines de semana al mes. | AUD 6,000 | media | [1](https://www.indailyqld.com.au/theweekendedition-brisbane/food-drink/2026/12/08/pavement-whispers-december-8-2026), [2](https://www.indailyqld.com.au/theweekendedition-brisbane/best-of/2026/12/02/best-new-cafes-brisbane-2026), [3](https://www.indailyqld.com.au/theweekendedition-brisbane/food-drink/2026/12/09/best-new-bars-brisbane-2026) |
+| **Formación en IA para dueños de negocios, ONG y clínicas** | Educación y formación | 76 | subiendo | positivo | Hay talleres de pago para dueños de negocios en Brisbane, como Amplify AI en South Brisbane (A$199, con transmisión en vivo), y antes un taller del National AI Centre en Bond University. Existe demanda comprobada de formación práctica. Las pymes quieren usar IA pero no hay subvención nacional en efectivo para comprarla. Por eso la formación es el punto de entrada más barato. | Talleres de medio día para dueños de negocios de servicios (inmobiliarias, clínicas, ONG), con plantillas de flujos de trabajo y políticas de uso. Se puede vender por Eventbrite o Luma y repetir cada mes. | AUD 1,000 | alta | [1](https://luma.com/amplifyai1), [2](https://www.ai.gov.au/news-and-insights/events/ai-business-leaders-brisbane), [3](https://truespeak.io/blog/government-grants-for-ai-in-australia-2026) |
+| **Comunidades de constructores de IA y circuito de startups** | Tecnología e IA | 66 | subiendo | positivo | Brisbane AI Developers tiene unos 584 miembros, el Queensland AI Hub ofrece preaceleradora y capítulos regionales, y hubo noches de pitch (TEN13 Touchdown, QUT, ilab de UQ). Tracxn cuenta dos unicornios en Brisbane. El ecosistema madura, con programas universitarios y estatales y visibilidad ante inversores. | Newsletter o comunidad de pago bajo que conecte fundadores part time con clientes piloto y con eventos, o un servicio de prototipos rápidos para quienes salen de las preaceleradoras. | AUD 800 | alta | [1](https://www.meetup.com/brisbane-ai-developers/), [2](https://qldaihub.com/programs/), [3](https://events.humanitix.com/touchdown-2026) |
+| **Moreton Bay como corredor de crecimiento** | Otros | 66 | estable | positivo | Moreton Bay ya reúne más de 33.500 negocios y 176.000 empleos, con un PIB regional de $26.880 millones. El programa Business Boost capacita a unos 1.500 negocios en marketing digital, café, arriendos y agroturismo, y se planea un hotel de 5 estrellas en North Lakes. Crecimiento de población al norte y apoyo del municipio; el programa Tech Essentials se llenó, lo que indica demanda. | Servicios digitales locales (sitio web, Google Business, reservas) para negocios de suburbios en crecimiento, vendidos en eventos de networking de Moreton Bay. | AUD 1,000 | media | [1](https://www.moretonbay.qld.gov.au/Services/Business-Investment/Business-Programs/Business-Boost-Initiative), [2](https://www.moretonbay.qld.gov.au/files/assets/public/v/1/services/annual-report/annual-report-2025-26/annual-report-2025-26-introduction.pdf), [3](https://www.mustdobrisbane.com/features/openings-get-excited-2026) |
+| **Proveedores pequeños para Brisbane 2032** | Turismo y eventos | 64 | estable | positivo | Brisbane 2032 publica compromisos de compra para pymes, empresas sociales, negocios de mujeres, First Nations, personas con discapacidad y regionales, y un banco socio ofrece formación en licitaciones. Empresas de la Sunshine Coast ya se posicionan. Faltan unos 5 años para los Juegos, los contratos de infraestructura avanzan y los proveedores se registran temprano. | Servicio de preparación de ofertas y registro de proveedores para pymes y empresas sociales, con plantillas de capacidad, referencias y cumplimiento. | AUD 1,500 | media | [1](https://www.olympics.com/en/brisbane-2032/the-committee/partners-sponsors-and-suppliers/procurement), [2](https://www.sunshinecoastnews.com.au/2026/04/28/coast-businesses-eye-2032-olympic-opportunities/), [3](https://www.robertson-scannell.com.au/news/quarterly-economic-update-december-2026/) |
+| **Agentes de IA y automatización para pymes de Brisbane** | Tecnología e IA | 60 | estable | mixto | Hay eventos de constructores de IA y agentes (AWS Startup Dev Day con OpenAI como keynote, YOW! Brisbane, bootcamps). Ya hay consultoras locales como Advancer Group que venden integración de IA a pymes, y un informe de ANZ dice que muchos compradores aceptan marketing con IA. Costos al alza y falta de personal empujan a automatizar, pero hay competencia local, así que hace falta un nicho claro. | Automatización de reservas, facturas y atención al cliente para un solo rubro (por ejemplo clínicas o cafés), con precio fijo mensual. | AUD 1,500 | alta | [1](https://startups.aws.com/events/aws-startup-dev-day-brisbane), [2](https://www.facebook.com/advancergroup/), [3](https://community.constantcontact.com/apac-franchisesmb/post/small-business-now-holiday-2026-QAZRdFUX08AyMOF) |
+| **Presión de costos y cumplimiento en pymes** | Servicios profesionales | 60 | estable | mixto | La inflación y el costo de operar son el principal freno para las pymes, junto con consumo débil y falta de personal. El crecimiento del empleo en Queensland empieza a moderarse. Las guías oficiales piden cuidado con la precisión y la privacidad de la IA. Márgenes ajustados y mayor cautela con los datos hacen que las pymes busquen ahorro y reglas claras de uso. | Paquete de política de uso de IA, revisión de privacidad y auditoría de costos de suscripciones para pymes, con precio fijo. | AUD 500 | alta | [1](https://smallbusiness.nsw.gov.au/help/common-questions/can-artificial-intelligence-help-your-business), [2](https://community.constantcontact.com/apac-franchisesmb/post/small-business-now-holiday-2026-QAZRdFUX08AyMOF), [3](https://www.robertson-scannell.com.au/news/quarterly-economic-update-december-2026/) |
+| **Preaceleradoras y apoyo universitario a fundadores** | Educación y formación | 58 | nuevo | positivo | UQ Ventures Empower e ilab, QUT Growth Lab y Foundry, y un Centro de Emprendimiento planificado en Griffith. La beca QUT Budding Entrepreneur ofrece $24.000 en tres años (cierre 11 de enero de 2027, orientada a estudiantes que empiezan en 2027). Las universidades compiten por atraer fundadores y ofrecen espacio, mentoría y visibilidad ante inversores. | Usar Empower o las noches de pitch abiertas de QUT para validar una idea con bajo costo, y ofrecer servicios de validación de clientes a equipos de esos programas. | AUD 500 | media | [1](https://ventures.uq.edu.au/programs/empower), [2](https://www.eventbrite.com.au/e/qut-entrepreneurships-open-pitch-night-2026-tickets-1975927653803), [3](https://www.linkedin.com/showcase/qut-entrepreneurship) |
+| **IA para manufactureros de Queensland (AI Adopt Uplift)** | Manufactura | 52 | estable | positivo | El Gobierno de Queensland financió $750.000 con ARM Hub para ayudar a fabricantes a incorporar IA. El trabajo de hoja de ruta sigue hasta fines de 2026 y los proyectos principales se anunciarán a inicios de 2027. Las fechas de cierre varían según la fuente. Subvención estatal y presión de productividad. Los proyectos de 2027 pueden generar subcontratos. | Subcontratar análisis de datos y paneles simples para fabricantes que terminan su hoja de ruta, empezando por inventario o calidad. | AUD 500 | alta | [1](https://anz.peoplemattersglobal.com/news/ai-and-emerging-tech/queensland-invests-adollar750000-to-build-manufacturing-workforce-ai-skills-52436), [2](https://www.business.qld.gov.au/industries/manufacturing-retail/manufacturing/grant-programs/ai-uplift) |
+| **IA para operadores de turismo de Queensland** | Turismo y eventos | 50 | estable | positivo | El programa Queensland Tourism AI Adoption, con apoyo estatal, cubre 130 negocios con informes, cursos y coaching hasta 2027, valorado en más de $1.800 por negocio. Programas financiados crean conciencia y demanda en operadores pequeños antes de 2032. | Servicio posterior al programa: implementar lo aprendido (respuestas automáticas, reservas, reseñas) para operadores pequeños. | AUD 800 | alta | [1](https://www.tourismtribe.com/programs/qld-tourism-ai/) |
+| **Comercio minorista: mercados, pop ups y presión de ventas** | Comercio y ecommerce | 46 | estable | mixto | Hay mercados navideños como el Brisbane Christmas Marketplace en Bowen Hills con registro abierto para vendedores. Brisbane quedó tercera en compras de Black Friday de Shopify, y la Navidad es clave para las pymes. Los compradores dicen que quieren apoyar a comercios locales, aunque el consumo es débil. | Marca de productos hechos a mano probada en mercados y luego vendida en Shopify, con textos y fotos hechos con IA para ahorrar costos. | AUD 2,500 | media | [1](https://www.eventbrite.com/e/brisbane-christmas-marketplace-small-business-expo-2026-tickets-2004374368693?aff=ebdssbdestsearch), [2](https://insidesmallbusiness.com.au/), [3](https://community.constantcontact.com/apac-franchisesmb/post/small-business-now-holiday-2026-QAZRdFUX08AyMOF) |
+| **Subvenciones y apoyo público para fundadores** | Finanzas | 42 | estable | mixto | El Female Founders Co-Investment Fund da entre $50.000 y $200.000 con proporción 1 a 3 frente al capital de inversores, aunque la fecha de cierre es contradictoria entre fuentes. Hay programas de preparación para inversión y el Backing Female Founders. No hay subvención nacional en efectivo para que una pyme compre automatización de IA, y el programa estatal de $10 millones aún no tenía página de postulación. Hay fondos estatales para levantar capital temprano, pero el acceso es restringido. | Servicio de monitoreo de subvenciones y redacción de postulaciones para fundadoras y pymes, con alertas automáticas. | AUD 500 | alta | [1](https://advance.qld.gov.au/programs-funds/entrepreneurs-and-startups), [2](https://advance.qld.gov.au/open-grants), [3](https://advance.qld.gov.au/grants/open-grants) |
 
 **Actividad por sector en Brisbane y Queensland** (elementos de los últimos 14 días frente a los 14 anteriores)
 
 | Sector | Ahora | Antes | Cambio | Sentimiento (-1 a 1) |
 |---|---|---|---|---|
-| Educación y formación | 11 | 6 | +5 | 0.35 |
-| Tecnología e IA | 9 | 9 | +0 | 0.41 |
-| Gastronomía y hospitalidad | 6 | 2 | +4 | 0.53 |
-| Servicios profesionales | 5 | 4 | +1 | 0.3 |
-| Otros | 4 | 10 | -6 | 0.45 |
+| Educación y formación | 12 | 4 | +8 | 0.36 |
+| Tecnología e IA | 9 | 5 | +4 | 0.41 |
+| Gastronomía y hospitalidad | 8 | 1 | +7 | 0.54 |
+| Servicios profesionales | 5 | 3 | +2 | 0.3 |
+| Otros | 4 | 8 | -4 | 0.45 |
 | Finanzas | 3 | 1 | +2 | 0.4 |
-| Turismo y eventos | 3 | 6 | -3 | 0.53 |
-| Manufactura | 2 | 1 | +1 | 0.45 |
+| Turismo y eventos | 3 | 5 | -2 | 0.53 |
 | Comunitario y social | 2 | 1 | +1 | 0.05 |
-| Comercio y ecommerce | 1 | 3 | -2 | 0.4 |
-| Salud y bienestar | 0 | 1 | -1 |  |
-| Transporte y logística | 0 | 2 | -2 |  |
+| Manufactura | 2 | 1 | +1 | 0.45 |
+| Energía y sostenibilidad | 1 | 0 | +1 | 0.4 |
+| Comercio y ecommerce | 1 | 2 | -1 | 0.4 |
+| Transporte y logística | 0 | 1 | -1 |  |
 
 ## Red de contactos
 
@@ -301,14 +270,15 @@ En Brisbane y SEQ lo que más se mueve es la gastronomía de barrio (restaurante
 
 | Prioridad | Grupo | Plataforma | Qué ganas | Cómo participar |
 |---|---|---|---|---|
-| alta | [AI Tinkerers Brisbane](https://brisbane.aitinkerers.org/) | Otro | Encuentro práctico de ingenieros, fundadores y constructores de agentes con demos en vivo y sin pitches, dentro de una red global grande. Buen lugar para co-fundadores técnicos y feedback honesto. | Solicita la membresía en el sitio (acceso por solicitud). Cuando te acepten, ofrece una demo breve de tu sistema multiagente (sin nada de QFD) y pregunta qué falta para llevarlo a producción. |
-| alta | [Build Club Brisbane](https://luma.com/hg1zp2y6) | Otro | Comunidad de constructores de IA con sesiones de co-working y cenas. Encaja con tus noches y fines de semana y es un buen lugar para encontrar socios y primeros clientes. | Postula al Slack AI Builder y asiste a una sesión de co-working. Comparte en el Slack un resumen corto de tu agente de búsqueda de empleo como ejemplo y pide casos de prueba. |
-| alta | [Brisbane AI Developers](https://www.meetup.com/brisbane-ai-developers/) | Meetup | Unos 584 miembros, charlas técnicas y noches de networking para fundadores. Acceso abierto y buena fuente de socios técnicos. | Únete en Meetup y asiste al próximo evento. Ofrece una charla breve sobre agentes en dominios regulados (CDR, Essential Eight). |
-| media | [Brisbane Startup Founders and Tech Professionals (Startup Oasis)](https://www.meetup.com/brisbane-startup-founders-and-tech-professionals/) | Meetup | Formato online con emparejamiento de co-fundadores y feedback de pitch, y una comunidad en Discord. Permite hacer networking sin desplazarte desde Morayfield. | Únete al Discord y presenta en un párrafo qué buscas (socio comercial o de producto para agentes en pymes). El evento del 22 de enero 2027 es a las 10:00 AEST, en horario laboral, así que usa primero el Discord. |
-| media | [AI Builders Brisbane](https://www.meetup.com/ai-builders-brisbane-ai-experts-engineers-ai-agents/) | Meetup | Meetup mensual para ingenieros y desarrolladores de agentes, los terceros miércoles. Es un buen lugar para encontrar colaboradores técnicos. | Únete y confirma la fecha de enero (no se verificó diciembre). Haz una pregunta técnica en la sesión y comparte un aprendizaje tuyo en el chat del grupo. |
-| media | [Brisbane Artificial Intelligence Meetup, ROI from AI](https://www.meetup.com/brisbane-artificial-intelligence-meetup-roi-from-ai/) | Meetup | Reúne a líderes de negocio y constructores interesados en retorno de inversión de IA y casos de uso de agentes. Es una fuente de primeros clientes que piensan en resultados, no en tecnología. | Únete y asiste al próximo evento. Lleva un caso con números simples de ahorro de horas en tareas administrativas y escucha qué objeciones aparecen. |
-| media | [Queensland AI Hub](https://qldaihub.com/) | Aceleradora | Hub apoyado por el Gobierno de Queensland con programas como Launch AI (pre-acelerador para productos y agentes de IA) y Office Hours mensuales con expertos. Puede dar mentoría sin capital. | Solicita acceso a Office Hours y pregunta por Launch AI. Por el apoyo gubernamental, declara y consulta la participación bajo la política de empleo secundario de QFD antes de comprometerte. |
-| baja | [Ocean Network](https://socialocean.com.au/contact/ocean-network) | Asociación | Red gratuita de dueños de negocios en Redcliffe, Moreton Bay y el norte de Brisbane. Es una fuente cercana de pymes locales como posibles primeros clientes. | Reuniones 2º y 4º martes de febrero a noviembre, sin fechas de diciembre. Confirma el horario (puede chocar con tu trabajo) y asiste una vez en 2027 con una pregunta sobre sus tareas administrativas más pesadas. |
+| alta | [AI Tinkerers Brisbane](https://brisbane.aitinkerers.org/) | Otro | Reúne ingenieros y fundadores que construyen agentes, con demos en vivo y sin pitches, dentro de una red global. Es el mejor lugar para encontrar cofundadores técnicos y mentores. No hay fecha visible, así que hay que seguir el grupo. | Solicita el acceso en el sitio. Cuando abran un cupo de demo, presenta tu prototipo multiagente (sin datos de QFD) con un aprendizaje técnico concreto, como evaluación y guardrails. |
+| alta | [Vibe Code Club - Brisbane Founders & Operators](https://www.meetup.com/vibe-code-club/) | Meetup | Es un grupo pequeño (unos 48 miembros) de dueños de negocios con ingresos de 500 mil a 10 millones de dólares al año que comparten flujos de trabajo con IA. Es el perfil de cliente temprano para agentes y automatización, y puedes conocer sus dolores reales. | Solicita el ingreso explicando que construyes agentes para pymes. Primera contribución: comparte un flujo de automatización concreto y pregunta a los miembros qué tarea administrativa les consume más tiempo. |
+| alta | [Build Club Brisbane](https://luma.com/x8vkdkmu) | Otro | Capítulo de Brisbane de una comunidad global de AI builders, con co-working y demos en el Queensland AI Hub, más una cena para constructores. Es un acceso directo a pares, posibles cofundadores y mentores. | Postula al Slack de AI Builder. Tu primera contribución puede ser una demo breve o una respuesta técnica útil a una pregunta de otro miembro; luego pide asistir al co-working de fin de semana si aparece. |
+| media | [Queensland AI (Meetup)](https://www.meetup.com/queensland_ai/) | Meetup | Es el grupo más grande (unos 5.384 miembros), con eventos presenciales en The Precinct, Fortitude Valley. Sirve para visibilidad y contactos amplios, aunque es menos específico para clientes. | Únete (acceso abierto) y asiste a un evento en la tarde o noche. Preséntate con una frase clara: arquitecto que ayuda a pymes a poner agentes de IA en producción con controles de riesgo. |
+| media | [Brisbane Startup Founders and Tech Professionals (Startup Oasis)](https://www.meetup.com/en-au/brisbane-startup-founders-and-tech-professionals/) | Meetup | Ofrece eventos virtuales gratuitos de búsqueda de cofundadores y pitch, y tiene una comunidad en Discord. Es útil con poco tiempo porque se participa desde casa. | Únete y entra al Discord. Publica un perfil breve con lo que aportas (arquitectura, agentes, regulación) y el tipo de cofundador que buscas (ventas en pymes o dominio sectorial). |
+| media | [Brisbane Artificial Intelligence Meetup - ROI from AI](https://www.meetup.com/brisbane-artificial-intelligence-meetup-roi-from-ai/) | Meetup | Enfocado en el retorno de la IA para líderes de negocio, con casos de agentes. Los asistentes son compradores potenciales, no solo técnicos. No se muestran fechas recientes, así que hay que verificar actividad. | Únete y observa los próximos eventos. Si hay uno, lleva un caso con cifras (horas ahorradas, costo) y conversa con los dueños de negocio sobre sus procesos manuales. |
+| media | [Ocean Network](https://socialocean.com.au/contact/ocean-network) | Asociación | Grupo gratuito de networking para dueños de negocio en Redcliffe, Moreton Bay y el norte de Brisbane. Es el único grupo local cercano a Morayfield y puede dar clientes cercanos (oficios, salud, inmobiliarias). Se reúne el segundo y cuarto martes de febrero a noviembre, y no se vieron fechas de diciembre. | Contacta por la página para confirmar horarios en 2027 y si hay sesiones de tarde. Lleva un ejemplo simple de automatización (agendamiento o respuesta a consultas) y pregunta a cada dueño qué tarea repite todos los días. |
+| media | [Queensland AI Hub](https://qldaihub.com/) | Aceleradora | Hub apoyado por el gobierno de Queensland en The Precinct, con el pre acelerador Launch AI para fundadores de productos y agentes, y Office Hours mensuales con expertos. Da mentores y visibilidad ante pymes e investigadores. Revisa la información, pues parte de ella es antigua. | Solicita acceso y reserva unas Office Hours con una pregunta concreta sobre tu nicho (gobernanza de IA para organizaciones medianas). Revisa si Launch AI admite fundadores a tiempo parcial. |
+| baja | [AI & Society (Meetup)](https://www.meetup.com/brisbane-ai-and-society-meetup-group/) | Meetup | Comunidad que nació en Brisbane, con conversación accesible sobre IA, ética y negocio, con la mayor cadencia de eventos en The Precinct. Es buena para ver temas de gobernanza y conocer gente de forma relajada, con eventos de fin de semana. | Únete (acceso abierto) y ve a un evento de fin de semana, como el café de las 7 am. Haz una pregunta sobre cómo las organizaciones medianas manejan privacidad y riesgos de IA para medir interés en un servicio de gobernanza. |
 
 ### Actividades próximas
 
@@ -316,60 +286,65 @@ En Brisbane y SEQ lo que más se mueve es la gastronomía de barrio (restaurante
 
 | Fecha | Actividad | Formato | Lugar | Costo | Prioridad | Por qué ir |
 |---|---|---|---|---|---|---|
-| 2026-12-16 | [Brisbane AI Developers meetup (end of 2026)](https://www.meetup.com/find/au--brisbane/digital-marketing/) | Presencial | Dr Gimlette, Brisbane City | No indicado | alta | Encuentro de fin de año hoy con gente que construye con IA. Útil para conocer socios técnicos y usuarios tempranos. Confirma la hora en Meetup; el enlace es una página de listado general. |
-| 2026-12-19 | [AI & Society Christmas End of Year Celebration Run and Coffee Club](https://www.meetup.com/en-au/ai-and-society-global-meetup-group/) | Presencial | Felons Brewing Co, 5 Boundary St, Fortitude Valley | No indicado | alta | Sábado 7 am hora de Brisbane, fuera del horario laboral. Forma ligera de conocer a los habituales de la comunidad de IA y sociedad antes de las fiestas. |
-| 2026-12-21 | [Non-profit utilising AI for grant writing training](https://allai.events/events/australia/brisbane) | Presencial | Brisbane (lugar no indicado) | $230 (moneda no indicada) | baja | Formación de IA para redacción de subvenciones en ONG. Puede inspirar una oferta pequeña para organizaciones sin fines de lucro. Lunes, formato y lugar sin confirmar; costo alto para tu presupuesto. |
-| 2026-12-21 | [HackerX Brisbane (AI) Employer Ticket](https://allai.events/events/australia/brisbane) | Presencial | Brisbane, Australia | No indicado | baja | Evento de contratación y networking con desarrolladores. El boleto es para empleadores, así que verifica elegibilidad. Útil solo si buscas colaboradores técnicos. |
-| 2026-12-23 | [Australian AI Festival 2026 & Awards industry lunch](https://oazis.app/en/event/australian-ai-festival-2026-at-otto-brisbane) | Presencial | OTTO Ristorante, South Brisbane | A$150 | media | Almuerzo con operadores locales de IA, útil para conocer posibles clientes. Es un miércoles al mediodía y cuesta A$150, así que solo vale la pena si tienes vacaciones y tu presupuesto lo permite. |
-| 2027-01-02 | [AI & Society New Year 2027 Run Walk Coffee Club](https://www.meetup.com/en-au/ai-and-society-global-meetup-group/) | Presencial | Felons Brewing Co, Fortitude Valley | No indicado | media | Encuentro de sábado por la mañana, relajado, para seguir construyendo relaciones con la comunidad de IA de Brisbane. |
-| 2027-01-20 | [Everything Open 2027](https://2027.everythingopen.au/) | Presencial | QUT Gardens Point, Brisbane | No indicado | baja | Conferencia abierta de tecnología de Linux Australia para conocer constructores. Cae en día laborable (miércoles), así que depende de que puedas tomar permiso; precio sin confirmar. |
-| 2027-01-21 | [The 5th Pillar / Sales and Marketing](https://eoqld.com.au/events/) | Presencial | Brisbane (lugar por confirmar) | $150+GST para invitados | baja | Jornada de ventas y marketing para fundadores, útil para probar ideas de go to market. Es un jueves, el lugar no está confirmado y el costo es relevante con tu presupuesto casi nulo. |
+| 2026-12-17 | [Automating more of your small business tasks](https://www.ai.gov.au/news-and-insights/events) | Presencial | Queensland (formato y sede por confirmar) | Gratis | baja | Muestra ejemplos de automatización para consultas, correo y reservas, útil para ver qué dudas tienen las pymes. Es hoy y probablemente en horario laboral, así que solo vale si puedes asistir. Confirma si es presencial u online. |
+| 2026-12-18 | [BNI Elevate Moreton Bay](https://www.eventbrite.com.au/b/australia--landsborough/business/) | Presencial | North Lakes Hotel, North Lakes (Moreton Bay) | Desde A$27.78 | baja | Grupo de referidos cercano a Morayfield, útil para conocer dueños de negocio locales. Es temprano en la mañana de un día laboral, por lo que choca con tu trabajo. Considéralo solo como prueba única o para 2027. |
+| 2026-12-19 | [AI & Society Christmas End of Year Celebration Run and Coffee Club](https://www.meetup.com/en-au/ai-and-society-global-meetup-group/) | Presencial | Felons Brewing Co, 5 Boundary St, Fortitude Valley | No indicado | alta | Sábado a las 7 am en Brisbane (la ficha dice 21:00 UTC del 18 de diciembre). Es una forma ligera, de fin de semana, de conocer a los habituales de la comunidad de IA antes de las fiestas y de preguntar por eventos de 2027. |
+| 2026-12-21 | [Non-profit utilising AI for grant writing training](https://allai.events/events/australia/brisbane) | Presencial | Brisbane (sede no indicada) | $230 (moneda no indicada) | baja | Capacitación de nicho sobre IA para redactar subvenciones en organizaciones sin fines de lucro. Sirve para evaluar un servicio para ONG, pero cuesta, es lunes y no hay sede confirmada. Prefiere mirar el temario antes de pagar. |
+| 2026-12-23 | [Australian AI Festival 2026 & Awards industry lunch](https://oazis.app/en/event/australian-ai-festival-2026-at-otto-brisbane) | Presencial | OTTO Ristorante, South Brisbane | A$150 | media | Almuerzo de la industria con operadores de IA locales, útil para conocer posibles clientes y aliados (Brayan Song fue finalista de estos premios). Es a mitad de semana y cuesta A$150, así que solo si tienes vacaciones y el presupuesto lo permite. |
+| 2027-01-02 | [AI & Society New Year 2027 Run Walk Coffee Club](https://www.meetup.com/en-au/ai-and-society-global-meetup-group/) | Presencial | Felons Brewing Co, Fortitude Valley | No indicado | media | Encuentro informal un sábado por la mañana para empezar el año conociendo gente de IA en Brisbane, sin presión de venta. Bueno para volver a ver a los habituales. |
+| 2027-01-13 | [NETJOY networking simplified](https://www.eventbrite.com.au/b/australia--landsborough/business/) | Presencial | Burpengary Community Club, Moreton Bay | No indicado | baja | Networking local, muy cerca de Morayfield, para conocer dueños de negocio de la zona. Es a mediodía de un miércoles, así que depende de tu disponibilidad. |
+| 2027-01-20 | [Everything Open 2027](https://2027.everythingopen.au/) | Presencial | QUT Gardens Point, Brisbane | No indicado | media | Conferencia abierta de tecnología de Linux Australia en Brisbane para conocer constructores y posibles cofundadores técnicos. Es de día entre semana, por lo que requeriría licencia; revisa el programa y el precio antes. |
+| 2027-01-21 | [The 5th Pillar / Sales and Marketing](https://eoqld.com.au/events/) | Presencial | Brisbane (sede por confirmar) | $150 + GST para invitados | baja | Jornada de ventas y marketing para fundadores, útil para probar tu salida al mercado, pero está organizada por Entrepreneurs' Organisation (dirigida a fundadores con ingresos relevantes), cuesta y no tiene sede. Poca prioridad con tu presupuesto. |
 
 **En línea**
 
 | Fecha | Actividad | Formato | Lugar | Costo | Prioridad | Por qué ir |
 |---|---|---|---|---|---|---|
-| 2026-12-17 | [AI Unleashed Summit](https://dev.events/meetups/OC/AU/AL/Brisbane/data) | En línea | Online | No indicado | baja | Cumbre de IA online que puedes seguir desde casa. El listado es un agregador con poco detalle, así que revisa agenda, precio y organizador antes de dedicarle tiempo. |
-| 2027-01-22 | [Startup Oasis: Find a Cofounder, Help or Join a Tech Startup](https://www.meetup.com/en-au/brisbane-startup-founders-and-tech-professionals/) | En línea | Online (10:00 AEST) | No indicado (el grupo dice que sus eventos son gratuitos) | media | Sesión online de emparejamiento de co-fundadores y feedback de pitch. Es un viernes a las 10:00, en horario laboral, así que confirma si puedes asistir; si no, usa el Discord del grupo. |
+| 2026-12-17 | [AI Unleashed Summit (sesión online)](https://dev.events/meetups/OC/AU/AL/Brisbane/data) | En línea | Online | No indicado | baja | Cumbre de IA online que puedes seguir desde casa, pero la ficha viene de un agregador sin organizador ni precio. Revisa agenda y costo antes de dedicarle tiempo. |
+| 2027-01-22 | [Startup Oasis: Find a Cofounder, Help or Join a Tech Startup](https://www.meetup.com/en-au/brisbane-startup-founders-and-tech-professionals/) | En línea | Online (10:00 AEST) | Gratis (según el grupo; precio no mostrado en la ficha) | media | Sesión online de pitch y búsqueda de cofundadores, sin traslados. Cae viernes a las 10:00 en horario de Brisbane, en horario laboral, así que requiere permiso o ver el Discord después. Agrupa las tres fichas repetidas de este evento. |
 
 ### A quién seguir en LinkedIn
 
 | Persona | Perfil | Publica sobre | Por qué seguirla |
 |---|---|---|---|
-| [David Hyman](https://au.linkedin.com/in/dhyman) | Fundador y CEO de monō ai; co-fundador de Lendi Group | Agentes de IA empresariales y transformación con IA, con experiencia en Lendi (servicios financieros). | Muestra cómo un fundador australiano aplica agentes en operaciones reguladas de crédito, muy cercano a tu experiencia en banca y datos regulados. Sirve para aprender posicionamiento. |
-| [Michael Batko](https://au.linkedin.com/in/batkomichael) | Coach de CEOs y fundadores en IA; ex CEO de Startmate | Liderazgo en IA, coaching de fundadores, aceleradoras y decisiones basadas en IA. | Perspectiva de alguien que vio muchas startups en etapa temprana. Sus publicaciones te ayudan a validar el nicho y puede abrir puertas con aceleradoras. |
-| [Jamie van Leeuwen](https://au.linkedin.com/in/jamie-vanleeuwen) | Fundador de Absolutely Ai (Brisbane) | Contenido creativo con IA y publicidad con IA para marcas de ecommerce. | Fundador de IA en Brisbane que puede ser un contacto local. Su actividad reciente no está verificada, así que confirma que publica antes de depender de este perfil. |
+| [Brayan Song](https://www.linkedin.com/in/brayansong/) | Fundador y ejecutivo técnico en Brisbane, implementación de IA (Easy Agency) | IA aplicada a negocios, ecosistema de startups de Brisbane, emprendimiento Australia y China, premios de IA | Un par local que vende implementación de IA; te muestra qué mensajes y casos funcionan con clientes y qué premios y comunidades importan en Brisbane. |
+| [Georgie Healy](https://www.linkedin.com/in/georginahealy/) | Lidera uno de los mayores programas de aceleración de IA de Australia y presenta el podcast In The Blink of AI | Ecosistema de IA australiano, fundadores, aceleradoras, carreras en startups | Da visibilidad de programas y fundadores de IA del país, y puede abrir puertas a aceleradoras. Su organización no figura en los resultados, así que verifícala antes de contactarla. |
+| [Syed Mosawi](https://www.linkedin.com/in/syedmosawi/) | Profesional de IA en Brisbane, vinculado a Responsible AI Australia | IA responsable, comunidad de innovación de Brisbane (The Precinct), ciencia y cuántica | Te mantiene al día con eventos y personas de IA responsable en Brisbane, clave para tu nicho de gobernanza, riesgo y cumplimiento. |
+| [David Hyman](https://au.linkedin.com/in/dhyman) | Fundador y CEO de monō ai, cofundador de Lendi Group | Construir empresas globales de IA desde Australia, transformación con IA en empresas, IA y creativos australianos | Un fundador con experiencia en servicios financieros y agentes empresariales; sus publicaciones sirven para ver cómo se escala IA desde Australia y cómo se transforma una operación. |
+| [Khoa Le](https://au.linkedin.com/in/khoa-le-eyesofai) | Fundador y CEO de Eyes of AI; menciona Salus Ventures, fondo de deep tech | Inversión en deep tech, soberanía digital, IA aplicada a la salud | Da señales de inversión y de política sobre IA soberana y resiliencia nacional, útil para tu dominio de resiliencia y emergencias fuera de QFD. Su afirmación sobre el fondo viene de sus propias publicaciones, verifícala antes de citarla. |
 
 ### Personas para contactar
 
-- **[Nissan Dookeran](https://luma.com/beiwem8i)**, Anfitrión y organizador de Build Club Brisbane (Build Club Brisbane), afinidad 88. Co-organiza las sesiones de co-working de IA y el hackathon de Build Club en Brisbane. Es la puerta de entrada a la comunidad local de constructores de agentes, donde puedes encontrar co-fundadores técnicos y primeros usuarios. *Cómo acercarte:* Solicita acceso al Slack AI Builder de Build Club y asiste a una sesión de co-working en fin de semana o noche. Lleva tu prototipo multiagente de permisos (sin datos ni sistemas de QFD) y pide feedback concreto, antes de pedir nada.
-- **[Razib Miah](https://www.meetup.com/brisbane-ai-developers/)**, Organizador de Brisbane AI Developers (Brisbane AI Developers (Meetup)), afinidad 82. Co-organiza un grupo de unos 584 miembros y ha anfitrionado noches de networking para fundadores en The Precinct. Conecta con desarrolladores que podrían ser socios técnicos. *Cómo acercarte:* Ve al encuentro de fin de año o al siguiente evento, preséntate en persona y ofrece una charla corta de 10 minutos sobre arquitectura de agentes con Claude API y OpenAI Agents SDK en entornos regulados.
-- **[Andrew Lai](https://itwire.com/business-it-news/data/smec-ai-launches-the-ai-information-line-free-national-ai-help-for-small-business-in-one-phone-call)**, Director Gerente de SMEC AI (SMEC AI (Small to Medium Enterprise Centre of AI)), afinidad 78. Lidera el centro federal que lanzó la AI Information Line gratuita para pymes en julio 2026. Ve la demanda real de pymes y puede derivar a quienes necesitan implementación práctica de agentes. También figura como organizador del meetup ROI from AI (según las fuentes, el nombre coincide; confirma que es la misma persona). *Cómo acercarte:* Asiste al meetup ROI from AI y, después, escríbele un mensaje breve con una observación concreta sobre las consultas de pymes y una pregunta sobre qué casos de uso de agentes se repiten más. No ofrezcas servicios en el primer mensaje.
-- **[Shan Vahora](https://www.smartcompany.com.au/startupsmart/australian-startup-raises-july-2026-bluenexus-hyades-esgaagent/)**, Fundador (ESGAgent.ai (Klean Technologies)), afinidad 76. Fundador en Brisbane de una startup de agentes verticales para reportes de clima, seguridad y gobernanza en industria pesada, con semilla liderada por DNX Ventures. Es un caso local de agentes verticales en dominios regulados, que es tu perfil. *Cómo acercarte:* Comenta públicamente su ronda o producto con una observación técnica sobre cumplimiento. Después propón un café corto para intercambiar aprendizajes sobre vender agentes en entornos regulados. No hables de industrias donde tu rol en QFD pueda generar conflicto.
-- **[Michael Batko](https://au.linkedin.com/in/batkomichael)**, Coach de CEOs y fundadores en IA; ex CEO de Startmate (batko.ai), afinidad 74. Ex CEO de Startmate que ahora asesora a fundadores y ejecutivos en decisiones basadas en IA. Es un posible mentor para elegir nicho y validar el primer cliente de pago. *Cómo acercarte:* Sigue su perfil y comenta con sustancia en dos o tres de sus publicaciones sobre liderazgo en IA. Luego pide 20 minutos para una pregunta específica sobre cómo elegir un nicho entre gobernanza de IA y agentes para pymes.
-- **[Tyson Jennings](https://ventures.uq.edu.au/article/2026/08/ventures-ilab-accelerator-chapter-2-2026-cohort-announced)**, Gerente de ilab (UQ Ventures, University of Queensland), afinidad 70. Dirige el acelerador ilab de UQ Ventures. Como egresado del Master of Data Science de UQ, puedes acceder a mentores (Entrepreneurs in Residence) y a una red de fundadores sin capital propio. *Cómo acercarte:* Escribe un correo corto como exalumno de UQ pidiendo saber si hay elegibilidad para egresados y fechas de la próxima convocatoria. Menciona que es un proyecto a tiempo parcial.
-- **[John Hawkins](https://www.meetup.com/en-au/brisbane-artificial-intelligence/)**, Chief AI Officer e investigador de machine learning (Intersect AI), afinidad 68. Presentó una charla sobre agentes de IA en el meetup de Queensland AI y ayuda a organizaciones con soluciones a medida. Es un par con quien comparar nicho, precios y posibles subcontrataciones. *Cómo acercarte:* Si vuelve a dar una charla, asiste y hazle una pregunta técnica sobre evaluación de agentes. Luego ofrece intercambiar notas sobre proyectos de agentes en servicios profesionales.
-- **[Wayne Custodio](https://business.uq.edu.au/event/19549/thought-leadership-series-ai-and-future-queensland-businesses)**, Socio fundador (AI IN Motion), afinidad 66. Dirige una práctica de asesoría en IA en Brisbane, con pasado en Deloitte, y creó el producto Chatter Buddy. Es un par para explorar alianzas (tú aportas arquitectura y gobernanza, él asesoría). *Cómo acercarte:* Escríbele referenciando la serie de liderazgo de UQ sobre IA y el futuro de las empresas de Queensland, y propón una conversación de 20 minutos sobre cómo se reparten el trabajo de estrategia e implementación.
-- **[Jason Tan](https://luma.com/x8vkdkmu)**, Fundador de Engage AI y ex líder de Build Club Brisbane (Engage AI / Build Club), afinidad 64. Anfitrión de cenas curadas de IA para constructores en Brisbane. Es un conector con fundadores que ya venden o construyen con agentes. *Cómo acercarte:* Postula a la próxima cena o sesión de Build Club con un perfil claro (arquitecto, agentes, dominios regulados) y agradece después con una nota que mencione una conversación concreta de la noche.
-- **[Quinton Anderson](https://app.dealroom.co/news/feed/australian-ai-agent-governance-platform-aigentsphere-raises-4m-seed-round)**, CEO (Aigentsphere), afinidad 60. Lidera una startup australiana de gobernanza de agentes de IA con semilla de A$4M. Valida que hay demanda de supervisión de agentes, justo donde se cruzan tu estrategia de IA, Essential Eight y agentes. *Cómo acercarte:* Sigue lo que publique la empresa y comenta con una perspectiva práctica sobre controles de agentes en banca o servicios regulados. Evita una petición directa; ofrece más adelante una conversación sobre pilotos con mid-market.
+- **[Brayan Song](https://www.linkedin.com/in/brayansong/)**, Fundador y ejecutivo técnico, implementación de IA para empresas (Easy Agency), afinidad 88. Es de Brisbane, implementa IA en empresas y fue finalista en los Australian AI Awards 2026. Es un par cercano a tu servicio de agentes para pymes y escribe sobre el puente Australia y China, parecido a tu puente con Latinoamérica. Puede ser aliado, subcontratista o referente de precios. *Cómo acercarte:* Comenta con algo concreto una de sus publicaciones sobre implementación de IA (por ejemplo, un aprendizaje técnico sobre agentes). Después envía una nota corta pidiendo 20 minutos de café virtual para comparar qué verticales de pymes responden mejor. No ofrezcas nada de entrada.
+- **[Jason Tan](https://luma.com/x8vkdkmu)**, Fundador de Engage AI y anfitrión de Build Club en Brisbane (Engage AI / Build Club), afinidad 84. Organiza la cena de AI builders de Brisbane y es contacto directo con la escena de constructores locales. Escribe sobre IA para ventas y es LinkedIn Top Voice, así que puede presentarte a fundadores y clientes potenciales. *Cómo acercarte:* Postula al Slack de AI Builder de Build Club y preséntate allí con una demo breve de tu agente multiagente de permisos, sin datos de QFD. Luego pide una invitación a la próxima cena o sesión de co-working.
+- **[Syed Mosawi](https://www.linkedin.com/in/syedmosawi/)**, Profesional de IA en Brisbane (Responsible AI Australia), afinidad 80. Está en Brisbane, se vincula a Responsible AI Australia y publica sobre el ecosistema de innovación local (The Precinct). Encaja con tu nicho de gobernanza, riesgo y cumplimiento de IA, donde tu perfil de Essential Eight, CDR y UNSW es poco común. *Cómo acercarte:* Reacciona a una de sus publicaciones sobre IA responsable con un comentario sustantivo. Luego escríbele para preguntar qué problemas de gobernanza de IA ve en organizaciones medianas y si hay eventos presenciales en Brisbane.
+- **[Razib Miah](https://www.meetup.com/brisbane-ai-developers/)**, Organizador, Brisbane AI Developers (Brisbane AI Developers (Meetup)), afinidad 78. Organiza un grupo de unos 584 miembros con charlas técnicas y noches de networking para fundadores. Es la puerta a posibles cofundadores técnicos y a la opción de dar una charla como arquitecto de agentes. *Cómo acercarte:* Asiste a una sesión y, después, ofrece una charla corta de 15 minutos sobre arquitectura de agentes con la API de Claude y gobernanza (guardrails). Propónselo por mensaje del Meetup, con tema y duración claros.
+- **[Shan Vahora](https://www.smartcompany.com.au/startupsmart/australian-startup-raises-july-2026-bluenexus-hyades-esgaagent/)**, Fundador (ESGAgent.ai (Klean Technologies)), afinidad 74. Fundador en Brisbane de una startup de agentes verticales que automatiza reportes de clima, seguridad y gobernanza, y levantó semilla liderada por DNX Ventures. Es un caso real de agente vertical en un dominio regulado, con lecciones sobre ventas y financiamiento. *Cómo acercarte:* Lee la nota de su ronda semilla y escríbele una pregunta específica, por ejemplo cómo validaron el primer cliente de pago antes de la ronda. Evita pedir presentaciones con inversionistas en el primer contacto.
+- **[Rob MacLachlan](https://opensummit.ai/brisbane)**, Fundador y director (Actualise AI), afinidad 72. Su consultora capacitó a más de 280 personas en IA para tareas cotidianas y habló en Open Summit AI Brisbane. Prueba que existe demanda de capacitación práctica, y podría ser competidor, socio o canal para tu oferta de formación en agentes. *Cómo acercarte:* Escríbele tras ver su charla de Open Summit, comentando un punto concreto. Pregunta qué piden más los equipos después de la capacitación básica (agentes, gobernanza) para detectar un hueco que tú cubras.
+- **[Andrew Lai](https://www.meetup.com/brisbane-artificial-intelligence-meetup-roi-from-ai/)**, Organizador de ROI from AI y director de SMEC AI (Brisbane Artificial Intelligence Meetup, ROI from AI), afinidad 70. Organiza un meetup de líderes de negocio y constructores centrado en el retorno de la IA. En SMEC AI lanzó una línea gratuita de ayuda en IA para pequeñas empresas (julio 2026), con acceso a pymes con dudas reales. Verifica si ambos perfiles llamados Andrew Lai son la misma persona. *Cómo acercarte:* Únete al grupo y propón presentar un caso corto de ROI de un agente (por ejemplo, tu agente de búsqueda de empleo con números reales). Es una forma de aportar antes de pedir.
+- **[Tyson Jennings](https://ventures.uq.edu.au/article/2026/08/ventures-ilab-accelerator-chapter-2-2026-cohort-announced)**, Manager de ilab (UQ Ventures), afinidad 68. Lidera el acelerador ilab de UQ, que incluye startups de automatización con IA, y los emprendedores en residencia asociados son posibles mentores. Eres egresado de UQ (Master of Data Science), así que podrías tener acceso a su comunidad. Confirma los criterios de elegibilidad. *Cómo acercarte:* Escribe con un mensaje corto preguntando si hay formatos de baja carga horaria (office hours, eventos de alumni) para fundadores a tiempo parcial. Menciona tu título de UQ y tu prototipo de agentes.
+- **[Kelly Bayer Rosmarin](https://www.innovationaus.com/banks-open-the-door-to-12-homegrown-ai-startups/)**, Cofundadora (Aigentsphere), afinidad 66. Cofundadora de una startup de gobernanza de IA elegida para el acelerador Buy Australian AI y exjefa de Optus. Tu perfil bancario (Citibank, CDR, ACCC) se cruza con su foco en ventas de IA a bancos. Es contacto de largo plazo; el acceso será difícil. *Cómo acercarte:* Sigue lo que publique sobre el acelerador y comenta con un punto técnico sobre gobernanza de agentes en banca. Más adelante, ofrece una conversación sobre la experiencia de Open Banking y CDR, sin pedir nada.
+- **[John Sharp](https://hooraydigital.au/blog/from-chatbot-to-employee-ai-agents-2026)**, Fundador (Hooray Digital (Brisbane)), afinidad 62. Agencia de Brisbane que escribe sobre agentes de IA para pequeñas empresas. Valida la demanda local y podría ser socio para trabajos técnicos de arquitectura que una agencia no hace, o competidor directo; conviene saberlo pronto. *Cómo acercarte:* Comenta su artículo sobre trabajos que los agentes pueden asumir, aportando un ejemplo técnico propio. Luego pregunta si subcontratan la parte de arquitectura, seguridad o integración.
+- **[Lee Hickin](https://www.mpamag.com/au/specialty/sme/australian-smes-ready-to-adopt-ai-but-only-with-right-training-nab/586990)**, Director Ejecutivo (National AI Centre (Department of Industry, Science and Resources)), afinidad 60. Es citado sobre la necesidad de capacitación a escala para pymes, ligada a la alianza de capacitación con NAB. Es una señal de política pública y de demanda para servicios de adopción de IA. No tiene LinkedIn en la entrada, así que es seguimiento de contexto, no contacto directo. *Cómo acercarte:* Lee el artículo y las iniciativas del National AI Centre con NAB para alinear tu oferta con los marcos de adopción responsable. No busques contacto directo todavía; usa sus iniciativas como argumento al conversar con pymes.
 
 ## Ideas que no pasan los filtros
 
 | Idea | Puntaje | Motivo |
 |---|---|---|
-| Kit de documentación de IA para proveedores de tecnología que venden a gobierno | 57.6 | puntaje 57.6 |
+| Kit de documentación de IA para proveedores de tecnología que venden a gobierno | 57.9 | puntaje 57.9 |
+| Evaluación de automatización de procesos para consejos locales y sus proveedores | 54.5 | puntaje 54.5 |
 
 ## Dominios evaluados
 
 | Dominio | Puntaje | Razón |
 |---|---|---|
-| Gobernanza, riesgo y cumplimiento de IA | 84 | Catalizador legal vigente desde el 10 de diciembre de 2026, tendencia de compliance en alza y encaje raro con tu perfil (Essential Eight, PII, sector regulado). Clientes que pagan sin licitaciones largas. |
-| Arquitectura como servicio | 76 | Encaje excelente y ruta rápida a ingresos con startups que necesitan pasar a producción y superar due diligence de clientes empresariales. |
-| AI agents y automatización para SMEs | 72 | Demanda amplia en pequeños negocios, pero el término 'ai agents' pierde fuerza semanal y hay mucha competencia. Funciona mejor como diagnóstico y piloto con ahorro medido. |
-| Fintech y datos regulados | 66 | Los bancos abren puertas a startups locales de IA y tu experiencia en CDR y bancos es rara, pero el mercado de pequeñas fintech es angosto y el ciclo de venta es más largo. |
-| Educación y formación | 66 | Educación y formación local crece (11 vs 6 menciones) y los talleres tienen sentimiento mejor al alza, pero genera ingresos pequeños por hora de trabajo. |
-| Puente LatAm y Australia | 55 | Nicho propio pero sin señales nuevas en este período; el mercado es difícil de medir. |
-| Emergencia y resiliencia comunitaria fuera de QFD | 40 | Sin evidencia nueva de demanda y con el mayor riesgo de conflicto con tu empleo. No se recomienda ahora. |
+| Gobernanza, riesgo y cumplimiento de IA | 84 | Obligación de divulgación vigente desde el 10 de diciembre, compliance y Privacy Act en alza persistente, y encaje fuerte con tu experiencia en bancos y Essential Eight. El sentimiento de la prensa es bajo, pero la demanda por obligación legal es real. |
+| Arquitectura como servicio | 77 | Las startups que venden a bancos y empresas necesitan arquitectura y evidencias de seguridad; se entrega rápido y con poco capital, aunque depende de la red de contactos. |
+| AI agents y automatización para SMEs | 72 | Demanda estable en pequeñas empresas y RDTI en alza, pero el término ai agents se enfría y hay mucha competencia de agencias; el diagnóstico y la evidencia técnica funcionan mejor que pilotos a medida. |
+| Fintech y datos regulados | 66 | Buen encaje técnico (CDR, ACCC), pero mercado pequeño y sin evidencia nueva este periodo; se absorbe mejor dentro del kit para startups que venden a bancos. |
+| Educación y formación | 66 | Educación y capacitación sube localmente y NAB con el National AI Centre impulsa la capacitación, pero la competencia gratuita es fuerte y el ingreso por hora es bajo. |
+| Puente Latinoamérica y Australia | 55 | Nicho propio de Raúl, pero sin evidencia nueva este periodo y mercado difícil de medir; úsalo como canal secundario en español. |
+| Emergencia y resiliencia comunitaria fuera de QFD | 42 | Sin evidencia nueva y con riesgo de conflicto medio o alto con tu empleo; no recomendable en esta etapa. |
 
 ## Tendencias
 
@@ -377,20 +352,20 @@ En Brisbane y SEQ lo que más se mueve es la gastronomía de barrio (restaurante
 
 | Término | Menciones | Antes | Lift |
 |---|---|---|---|
-| rdti | 5 | 0 | 5.47 |
-| chatgpt | 4 | 0 | 4.56 |
-| pre accelerator | 4 | 0 | 4.56 |
-| queensland | 10 | 3 | 2.51 |
-| ato | 3 | 0 | 3.65 |
-| budget 2026 27 | 3 | 0 | 3.65 |
-| empower | 3 | 0 | 3.65 |
-| grants | 3 | 0 | 3.65 |
-| hospitality | 3 | 0 | 3.65 |
-| industry growth program | 3 | 0 | 3.65 |
-| privacy | 3 | 0 | 3.65 |
-| software | 3 | 0 | 3.65 |
+| openings | 6 | 0 | 4.6 |
+| rdti | 6 | 0 | 4.6 |
+| ato | 4 | 0 | 3.28 |
+| budget 2026 27 | 4 | 0 | 3.28 |
+| chatgpt | 4 | 0 | 3.28 |
+| pre accelerator | 4 | 0 | 3.28 |
+| queensland | 11 | 3 | 1.97 |
+| empower | 3 | 0 | 2.63 |
+| grant | 3 | 0 | 2.63 |
+| grants | 3 | 0 | 2.63 |
+| hospitality | 3 | 0 | 2.63 |
+| industry growth program | 3 | 0 | 2.63 |
 
-**Palabras y frases más repetidas:** small business (12), tax incentive (10), ai agents (7), small businesses (7), ai tools (6), ai (69), business (25), small (24), december (23), program (21), founders (19), shows (18), businesses (18), page (18), government (15), founder (14), startups (13), tax (13), tools (12), listing (12)
+**Palabras y frases más repetidas:** small business (12), tax incentive (12), ai agents (7), small businesses (7), ai (72), small (25), business (25), december (24), program (22), founders (20), shows (19), businesses (19), page (19), government (16), tax (15), startups (14), founder (14), tools (13), open (12)
 
 **Temas con más evidencia y su sentimiento promedio** (de -1 a 1)
 
@@ -411,50 +386,50 @@ En Brisbane y SEQ lo que más se mueve es la gastronomía de barrio (restaurante
 
 ## Análisis histórico
 
-Datos desde 2026-11-04, 18 ejecuciones anteriores. Series semanales de 2026-W44 a 2026-W51 (una barra por semana; · = sin datos). Elementos por semana: ▁█▃▃▄▂▄▁ (0, 145, 57, 55, 71, 36, 63, 15).
+Datos desde 2026-11-04, 19 ejecuciones anteriores. Series semanales de 2026-W44 a 2026-W51 (una barra por semana; · = sin datos). Elementos por semana: ▁█▃▃▄▂▄▂ (0, 145, 57, 55, 71, 36, 63, 25).
 
 **Términos persistentes** (aparecen semana tras semana: señal más sólida que un pico)
 
 | Término | Semanas presente | Total | Evolución | Participación |
 |---|---|---|---|---|
-| brisbane | 7/8 | 51 | ▁█▄▃▂▂▂▁ | baja |
-| australia | 7/8 | 34 | ▁█▂▂▅▁▃▂ | sube |
+| brisbane | 7/8 | 52 | ▁█▄▃▂▂▂▂ | baja |
+| australia | 7/8 | 35 | ▁█▂▂▅▁▃▂ | estable |
 | small business | 7/8 | 34 | ▁█▁▅█▅▆▁ | sube |
-| queensland | 7/8 | 30 | ▁█▃▁▂▂▃▂ | sube |
-| compliance | 7/8 | 19 | ▁█▃▃▃▃▃▆ | sube |
+| queensland | 7/8 | 31 | ▁█▃▁▂▂▃▂ | sube |
+| compliance | 7/8 | 20 | ▁█▃▃▃▃▃█ | sube |
 | ai agents | 6/8 | 41 | ▁█▃▂▄▂▁▁ | baja |
-| accelerator | 6/8 | 23 | ▁█▂▃▄▁▂▃ | sube |
+| accelerator | 6/8 | 23 | ▁█▂▃▄▁▂▃ | estable |
 | founders | 6/8 | 18 | ▁▆▂▂▅▂█▁ | estable |
+| ai | 6/8 | 17 | ▁█▂▁▃▁▁▁ | estable |
 | ai adoption | 6/8 | 16 | ▁▆▆▂█▄▆▁ | estable |
 | networking | 6/8 | 16 | ▁█▁▂▂▁▂▁ | estable |
 | governance | 6/8 | 14 | ▁█▃▂▂▃▂▁ | estable |
-| funding | 6/8 | 13 | ▁▆▂█▂▁▄▄ | sube |
+| funding | 6/8 | 13 | ▁▆▂█▂▁▄▄ | estable |
 | startups | 6/8 | 12 | ▁█▂▂▃▂▂▁ | estable |
 | moreton bay | 6/8 | 12 | ▁█▅▅▃▃█▁ | estable |
-| automated decisions | 6/8 | 10 | ▁█▁▅▅▃▃▃ | sube |
 
 **Ganando y perdiendo participación** (pendiente de su peso semanal)
 
 | Término | Evolución | Total | Dirección |
 |---|---|---|---|
-| compliance | ▁█▃▃▃▃▃▆ | 19 | sube |
-| accelerator | ▁█▂▃▄▁▂▃ | 23 | sube |
-| funding | ▁▆▂█▂▁▄▄ | 13 | sube |
-| industry growth program | ▁▄▁▁▁▁█▄ | 4 | sube |
-| small business | ▁█▁▅█▅▆▁ | 34 | sube |
-| ato | ▁▁▁▁▁▁█▄ | 3 | sube |
+| compliance | ▁█▃▃▃▃▃█ | 20 | sube |
+| openings | ▁▁▂▂▁▁█▄ | 8 | sube |
+| ato | ▁▁▁▁▁▁██ | 4 | sube |
+| rdti | ▁▄▄▂▁▁█▄ | 11 | sube |
+| budget 2026 27 | ▁▁▁▁▁▁█▃ | 4 | sube |
+| queensland | ▁█▃▁▂▂▃▂ | 31 | sube |
 | ai agents | ▁█▃▂▄▂▁▁ | 41 | baja |
-| brisbane | ▁█▄▃▂▂▂▁ | 51 | baja |
-| ai | ▁█▂▁▃▁▁▁ | 16 | baja |
+| brisbane | ▁█▄▃▂▂▂▂ | 52 | baja |
 | security | ▁█▃▂▁▁▁▁ | 8 | baja |
 | training | ▁▂█▄▁▁▁▁ | 7 | baja |
-| automation | ▁██▃▁▁▃▁ | 8 | baja |
+| networking | ▁█▁▂▂▁▂▁ | 16 | baja |
+| governance | ▁█▃▂▂▃▂▁ | 14 | baja |
 
 **Ocurrencias acumuladas (todo el historial)**
 
-Etiquetas: brisbane (51), ai agents (41), australia (34), small business (34), queensland (30), accelerator (23), compliance (19), founders (18), ai (16), ai adoption (16), networking (16), governance (14), funding (13), privacy act (13), moreton bay (12), startups (12), meetup (11), automated decisions (10), qut (10), rdti (10)
+Etiquetas: brisbane (52), ai agents (41), australia (35), small business (34), queensland (31), accelerator (23), compliance (20), founders (18), ai (17), ai adoption (16), networking (16), governance (14), privacy act (14), funding (13), moreton bay (12), startups (12), meetup (11), rdti (11), automated decisions (10), qut (10)
 
-Frases: small business (37), ai agents (35), ai adoption (21), tax incentive (20), small businesses (20)
+Frases: small business (37), ai agents (35), tax incentive (22), ai adoption (21), small businesses (20)
 
 **Sentimiento por tema en el tiempo** (de -1 a 1)
 
@@ -478,20 +453,20 @@ Frases: small business (37), ai agents (35), ai adoption (21), tax incentive (20
 | Persona | Rol | Organización | Apariciones | Primera vez | Última vez |
 |---|---|---|---|---|---|
 | [Annie Liao](https://luma.com/x8vkdkmu) | Founder of Build Club | Build Club | 18 | 2026-11-04 | 2026-12-16 |
+| [Lee Hickin](https://www.mpamag.com/au/specialty/sme/australian-smes-ready-to-adopt-ai-but-only-with-right-training-nab/586990) | Executive Director | National AI Centre (Department of Industry, Science and Resources) | 16 | 2026-11-04 | 2026-12-17 |
+| [Jasmine Vreugdenburg](https://scbusinesscouncil.com.au/wp-content/uploads/2025/03/UniSC_Innovation.pdf) | Director, UniSC Innovation | University of the Sunshine Coast | 16 | 2026-11-04 | 2026-12-17 |
 | [Andrew Lai](https://itwire.com/business-it-news/data/smec-ai-launches-the-ai-information-line-free-national-ai-help-for-small-business-in-one-phone-call) | Managing Director | SMEC AI | 16 | 2026-11-04 | 2026-12-16 |
 | [Tyson Jennings](https://ventures.uq.edu.au/article/2026/08/ventures-ilab-accelerator-chapter-2-2026-cohort-announced) | ilab Manager | UQ Ventures, University of Queensland | 16 | 2026-11-04 | 2026-12-16 |
-| [Lee Hickin](https://itwire.com/business-it-news/data/smec-ai-launches-the-ai-information-line-free-national-ai-help-for-small-business-in-one-phone-call) | Executive Director | National AI Centre (Department of Industry, Science and Resources) | 15 | 2026-11-04 | 2026-12-16 |
-| [Jasmine Vreugdenburg](https://www.unisc.edu.au/about/unisc-news/news-archive/2025/april/next-gen-innovation-to-take-flight-with-new-high-tech-labs) | Director, UniSC Innovation | University of the Sunshine Coast | 15 | 2026-11-04 | 2026-12-16 |
-| [Heidi Cooper](https://insidesmallbusiness.com.au/latest-news/ai-brings-queensland-smes-to-a-digital-crossroads) | Chief Executive Officer | Business Chamber Queensland | 14 | 2026-11-04 | 2026-12-16 |
-| [Steve Minnikin](https://www.sunshinecoastnews.com.au/2026/04/28/coast-businesses-eye-2032-olympic-opportunities/) | Minister for Small and Family Business (Queensland) | Queensland Government | 14 | 2026-11-08 | 2026-12-13 |
-| [Shetal Balaji](https://unswfounders.com/newsletter/mistral-ai) | AI Program Manager | UNSW Founders | 13 | 2026-11-04 | 2026-12-16 |
+| [Heidi Cooper](https://insidesmallbusiness.com.au/latest-news/ai-brings-queensland-smes-to-a-digital-crossroads) | Chief Executive Officer | Business Chamber Queensland | 15 | 2026-11-04 | 2026-12-17 |
+| [Steve Minnikin](https://www.sunshinecoastnews.com.au/2026/04/28/coast-businesses-eye-2032-olympic-opportunities/) | Minister for Small and Family Business (Queensland) | Queensland Government | 15 | 2026-11-08 | 2026-12-17 |
+| [Shetal Balaji](https://unswfounders.com/newsletter/mistral-ai) | AI Program Manager | UNSW Founders | 14 | 2026-11-04 | 2026-12-17 |
+| [Peter Flannery](https://moretondailybusiness.com.au/news/moreton-bay-economic-development-budget-2026/) | Mayor | City of Moreton Bay | 11 | 2026-11-08 | 2026-12-17 |
+| [Raine Gaisford](https://natlawreview.com/press-releases/advance-queensland-backs-ai-startup-tackling-b2b-brand-measurement) | Founder | Brander | 11 | 2026-11-15 | 2026-12-17 |
 | [Nissan Dookeran](https://luma.com/j07janh7) | Brisbane host for Build Club hackathon and co-working events | Build Club | 11 | 2026-11-04 | 2026-12-08 |
-| [Raine Gaisford](https://natlawreview.com/press-releases/advance-queensland-backs-ai-startup-tackling-b2b-brand-measurement) | Founder | Brander | 10 | 2026-11-15 | 2026-12-16 |
 | [Andrew Lai](https://www.meetup.com/brisbane-artificial-intelligence-meetup-roi-from-ai/) | Organiser listed for Brisbane AI ROI meetup | Brisbane Artificial Intelligence Meetup - ROI from AI | 10 | 2026-11-04 | 2026-12-08 |
-| [Peter Flannery](https://moretondailybusiness.com.au/news/moreton-bay-economic-development-budget-2026/) | Mayor | City of Moreton Bay | 10 | 2026-11-08 | 2026-12-06 |
-| [Steve Baxter](https://en.wikipedia.org/wiki/Steve_Baxter_(entrepreneur)) | Investor and entrepreneur; founder of River City Labs | River City Labs (Brisbane) | 8 | 2026-11-04 | 2026-12-16 |
-| [Krissie Jones](https://smallbusinessconnections.com.au/nab-national-ai-centre-launch-practical-ai-upskilling-initiative-for-smes) | Executive for Small Business | NAB | 8 | 2026-11-04 | 2026-12-16 |
-| [Shan Vahora](https://www.smartcompany.com.au/startupsmart/australian-startup-raises-july-2026-bluenexus-hyades-esgaagent/) | Founder | ESGAgent.ai (Klean Technologies) | 8 | 2026-11-04 | 2026-12-16 |
+| [Krissie Jones](https://smallbusinessconnections.com.au/nab-national-ai-centre-launch-practical-ai-upskilling-initiative-for-smes) | Executive, Small Business | NAB | 9 | 2026-11-04 | 2026-12-17 |
+| [Rob MacLachlan](https://opensummit.ai/brisbane) | Founder and director | Actualise AI | 9 | 2026-11-17 | 2026-12-17 |
+| [Andrew McKellar](https://ibsintelligence.com/ibsi-news/ai-adoption-surges-among-australian-smes/) | Chief Executive Officer | Australian Chamber of Commerce and Industry (ACCI) | 8 | 2026-11-04 | 2026-12-17 |
 
 
 ## Historial de ideas
@@ -500,44 +475,44 @@ Puntaje compuesto por ejecución (últimas 8).
 
 | Idea | Vista desde | Evolución | Último |
 |---|---|---|---|
-| Sprint de preparación para decisiones automatizadas y privacidad, para SMEs y ONGs | 2026-11-19 | ▇▁▆▃▁▂▃█ (85.3 a 85.5) | 85.5 |
-| Auditoría de permisos y seguridad de agentes de IA para SMEs | 2026-11-04 | █▂▂▄▄▄▁▁ (84.8 a 81.3) | 81.3 |
-| Diagnóstico y hoja de ruta de IA en 2 semanas para SMEs (puerta de entrada a pilotos) | 2026-11-29 | ▁▅█▃▁▃▁ (80.5 a 80.7) | 80.7 |
-| Arquitecto de IA fraccional para startups y scaleups | 2026-11-04 | ▆▅▅▄▁▂██ (78.6 a 79.2) | 79.2 |
-| Kit de debida diligencia de seguridad y gobernanza de IA para startups que venden a bancos | 2026-12-16 | ▄ | 77.0 |
-| Paquete de política de IA y divulgación de decisiones automatizadas para ONGs | 2026-11-04 | ▆▁▇▇█▆▆▄ (79.8 a 75.6) | 75.6 |
+| Sprint de preparación para decisiones automatizadas y privacidad, para SMEs y ONGs | 2026-11-19 | ▁▆▃▁▂▃█▆ (83.5 a 85.0) | 85.0 |
+| Auditoría de permisos y seguridad de agentes de IA para SMEs | 2026-11-04 | ▂▄▇█▇▂▁▃ (81.8 a 82.0) | 82.0 |
+| Kit de debida diligencia de seguridad y gobernanza de IA para startups que venden a bancos | 2026-12-16 | ▁█ (77.0 a 81.8) | 81.8 |
+| Diagnóstico y hoja de ruta de IA en 2 semanas para SMEs (puerta de entrada a pilotos) | 2026-11-29 | ▃▆█▅▄▅▄▁ (80.5 a 79.2) | 79.2 |
+| Arquitecto de IA fraccional para startups y scaleups | 2026-11-04 | ▅▅▄▁▂██▅ (78.5 a 78.5) | 78.5 |
+| Preparación de evidencias de I+D (RDTI) y subvenciones de IA para pequeñas empresas, en alianza con asesores | 2026-11-04 | ▂▂▁▂▁▃▅█ (60.5 a 77.3) | 77.3 |
+| Paquete de política de IA y divulgación de decisiones automatizadas para ONGs | 2026-11-04 | ▁▇▇█▆▆▄▃ (68.1 a 73.8) | 73.8 |
+| Talleres prácticos de agentes de IA para dueños de SMEs y ONGs en Brisbane | 2026-11-04 | █▇▄▃▂▂▄▁ (78.1 a 73.1) | 73.1 |
+| Kit de documentación de IA para proveedores de tecnología que venden a gobierno | 2026-12-10 | █▁▁ (63.1 a 57.9) | 57.9 |
+| Evaluación de automatización de procesos para consejos locales y sus proveedores | 2026-12-17 | ▄ | 54.5 |
 | Cumplimiento y datos del consumidor (CDR, Open Banking) como servicio para pequeñas fintech | 2026-11-04 | ▂▁▅▅▆█▅▄ (68.7 a 70.8) | 70.8 |
-| Preparación de evidencias de I+D (RDTI) y subvenciones de IA para pequeñas empresas, en alianza con asesores | 2026-11-04 | ▁▃▂▁▃▁▅█ (53.3 a 70.4) | 70.4 |
 | Paquete de flujos de IA para firmas de contabilidad y bookkeeping | 2026-11-04 | ▇▆▃▅▁▁█▄ (75.0 a 70.0) | 70.0 |
-| Kit de documentación de IA para proveedores de tecnología que venden a gobierno | 2026-12-10 | █▁ (63.1 a 57.6) | 57.6 |
-| Talleres prácticos de agentes de IA para dueños de SMEs y ONGs en Brisbane | 2026-11-04 | ▁█▇▂▂▁▁▂ (74.6 a 75.5) | 75.5 |
 | Pilotos de agentes de IA con alcance fijo y ahorro medido para SMEs | 2026-11-04 | ▃█▇▅▄▁▂▁ (75.3 a 73.7) | 73.7 |
 | Puente LatAm y Australia: adopción de IA para negocios hispanohablantes y exportadores | 2026-11-04 | █▇▃▅▅▃▁▄ (71.5 a 70.6) | 70.6 |
 | Recepcionista de voz con IA para tradies y clínicas pequeñas | 2026-11-04 | █▅▅▄▄▁▁▃ (71.0 a 65.8) | 65.8 |
-| Automatización de RR.HH. y nómina para firmas de 30 a 49 empleados | 2026-11-26 | █▁ (70.0 a 66.9) | 66.9 |
 
 ## Notas de la ejecución
 
-- news: Solo encontré pocas noticias de Brisbane dentro de la ventana de siete días, así que incluí fuentes nacionales relevantes. Varios resultados son agregadores o blogs sin fecha clara, por lo que los marqué como tales y dejé vacía la fecha cuando no aparecía.
-- brisbane_ecosystem: Pocos resultados caen dentro de la ventana de 21 días porque la mayoría de programas de Brisbane ya cerraron. El Queensland Chief Entrepreneur vigente no se confirmó, y las fechas del Female Founders Co-Investment Fund se contradicen entre fuentes. No se encontraron resultados de River City Labs, The Precinct ni startupstatus.
-- national_programs: Búsqueda limitada: no encontré eventos con fecha futura en Brisbane en los resultados (los talleres de AI del 2 y 7 de diciembre ya pasaron) ni grupos con enlace directo. Hay contradicciones de estado: el Industry Growth Program figura como pausado en varias fuentes pero como cerrado el 11 de diciembre de 2026 en industry.gov.au, por lo que prioricé la fuente oficial. Las normas de IA tienen versiones distintas según el medio, y los programas de adopción de IA para pymes listados como abiertos suelen estar ya cerrados.
-- universities: No encontré eventos con fecha posterior al 16 de diciembre de 2026 en Brisbane; los eventos de UQ, QUT y UniSC que aparecen ya pasaron. Los resultados de Griffith fueron casi todos listados de grados y cursos, así que no incluí ninguno, y UniSC está en Sunshine Coast, fuera de Brisbane.
-- communities: No se encontraron hilos reales de Reddit, Whirlpool, Indie Hackers ni Hacker News dentro de la ventana de 45 días, así que no pude identificar dolores repetidos de fundadores; las búsquedas devolvieron sobre todo blogs de marketing y páginas genéricas. No hay eventos futuros con fecha confirmada en los resultados, y los enlaces de r/AustralianStartups y del grupo Business in Brisbane no aparecen con URL, por lo que quedaron fuera. Conviene repetir la búsqueda directamente en Reddit y Whirlpool con términos más específicos.
-- linkedin_authorities: No se encontraron publicaciones de LinkedIn de los últimos 14 días y los perfiles hallados son instantáneas antiguas (147 a 384 días), así que la actividad actual no está verificada. Se usaron búsquedas sin operadores site por política de la herramienta, y varias fuentes son agregadores como Ellty, Crunchbase o dev.events; los eventos de Brisbane con fecha confirmada son escasos.
-- events: Las búsquedas encontraron pocos eventos con fecha confirmada entre el 16 de diciembre de 2026 y el 15 de enero de 2027, y la mayoría de los eventos de IA en Brisbane (YOW!, DDD, TEN13, Open Summit) ocurren antes de esa ventana. Varios grupos y eventos de Build Club, AWS Startup Dev Day y AI Café no muestran fecha en los resultados, por lo que no se incluyeron como eventos; no se encontraron elementos publicados en los últimos 7 días.
-- brisbane_trends: Los resultados tienen poca cobertura de cierres, eventos y grupos, así que no se incluyeron. Varias fechas son aproximadas según la antigüedad indicada en la búsqueda y algunos elementos son agregadores o no específicos de Brisbane. Se descartaron elementos sin fecha clara o fuera de la ventana de 21 días cuando no eran programas activos.
-- groups_to_join: No encontré eventos confirmados en Brisbane con fecha posterior al 16 de diciembre de 2026 en los resultados, así que la lista de eventos quedó vacía. Varias fechas de los grupos de Meetup son antiguas o no se muestran, por lo que la actividad reciente debe verificarse en cada página. Los búsquedas con operadores site: no se usaron; se hicieron consultas con palabras clave.
-- pain_points: No hay eventos ni grupos con enlace y fecha dentro de la ventana en los resultados, así que se dejan vacíos. Varias fuentes fuertes (NAB, National AI Centre, Pitcher, PwC, Free Me Up y AMP) quedaron fuera de los 60 días y solo se usaron como contexto, y algunas fuentes no muestran fecha de publicación exacta.
+- news: Búsqueda limitada: no encontré eventos con fecha futura en Brisbane en los resultados, y los grupos que aparecen no tienen enlace. Varias noticias vienen de agregadores (DEV Community, blogs de proveedores), así que conviene verificarlas en la fuente original; la fecha de Bonsai Legal y del tracker de ai.gov.au no está clara.
+- brisbane_ecosystem: Casi ninguna fuente cae dentro de la ventana de 21 días, así que incluí solo programas activos y eventos futuros; el titular actual del cargo de Chief Entrepreneur no pudo confirmarse porque aparecen dos nombres distintos. Los precios de la mayoría de eventos y el calendario actual de los grupos no se mostraron en los resultados.
+- national_programs: Casi todas las fuentes de programas tienen más de 30 días, por lo que incluí solo programas activos, normativas con fechas próximas y dos eventos de hoy en Queensland. Los estados de AI Adopt y del Industry Growth Program difieren entre agregadores y no pude confirmarlos en business.gov.au, así que conviene revisarlos allí. No encontré grupos de la comunidad con enlace visible ni eventos futuros en Brisbane con formato confirmado.
+- universities: Se revisaron seis búsquedas y la mayoría de los resultados datados son anteriores a la ventana de 30 días, así que solo incluí noticias de diciembre de 2026 y programas activos. No encontré eventos en Brisbane con fecha posterior al 17 de diciembre de 2026 en las fuentes, por eso la lista de eventos está vacía. Griffith solo mostró cursos de grado y no programas de fundadores, y el programa ilab exige dedicación completa, poco compatible con un fundador a tiempo parcial.
+- communities: Reddit y Indie Hackers apenas devolvieron resultados dentro de la ventana de 45 días, y los que aparecieron eran antiguos o genéricos, así que no pude confirmar dolores repetidos en r/smallbusiness, r/AusFinance ni r/brisbane. No encontré eventos con fecha posterior al 17 de diciembre de 2026 en los resultados. El único hilo reciente claro es el de Whirlpool sobre atención telefónica con IA, y las demás entradas son comunidades sin fecha verificada.
+- linkedin_authorities: Las búsquedas devolvieron muy pocos resultados recientes: solo dos elementos caen dentro de la ventana de 14 días, y no aparecieron eventos con fecha futura en Brisbane. Las búsquedas site: se adaptaron a texto libre, y la mayoría de perfiles de LinkedIn y artículos encontrados son anteriores a la ventana, por lo que se usaron como personas o grupos.
+- events: Pocos eventos con fecha confirmada dentro de los próximos 30 días (17 dic 2026 a 16 ene 2027). Varios listados de Luma y Eventbrite sobre IA en Brisbane (AI Operators Lunch, AI Café, Build Club, AWS Startup Dev Day) no mostraron fecha, así que se excluyeron. YOW! Brisbane y TEN13 Touchdown ocurrieron antes de la ventana. Los datos de Eventbrite de "We Are Women Mastermind" aparecen con fechas contradictorias (12 y 18 de diciembre), por eso se omitieron. No se encontraron noticias recientes de la última semana.
+- brisbane_trends: Solo encontré pocos elementos dentro de la ventana de 21 días, así que incluí programas activos aunque sean anteriores. No aparecieron eventos con fecha futura en Brisbane y dejé fuera datos de costo de vida y confianza empresarial por ser antiguos. Las búsquedas se agotaron antes de cubrir closures, side hustles y Ipswich o Logan.
+- groups_to_join: No se encontraron eventos futuros confirmados con fecha posterior al 17 de diciembre de 2026, porque las fechas visibles en Meetup ya pasaron. Las búsquedas específicas de Slack y Discord para Brisbane dieron poco resultado activo, así que no se incluyeron. La actividad de varios grupos se estima por el número de miembros y los eventos pasados, no por publicaciones recientes, y algunos resultados son antiguos.
+- pain_points: Búsqueda limitada: no aparecieron eventos ni grupos de fundadores en Brisbane con fecha o enlace dentro de los resultados. Varias fuentes útiles (encuestas de AMP, NAIC, UTS, Mav) quedan fuera de la ventana de 60 días, y las cifras de proveedores (ServiceScale, Mindiam, Ampcome) son afirmaciones sin verificar que conviene contrastar con el original.
 
 ## Costo de la ejecución
 
 | Modelo | Etapas | Llamadas | Tokens entrada | Tokens salida | Búsquedas web | USD | AUD |
 |---|---|---|---|---|---|---|---|
-| claude-haiku-5-5 | collector | 21 | 1,376,540 | 143,145 | 58 | 0.79 | 1.12 |
-| claude-sonnet-5-5 | analyst, people, local_trends | 4 | 91,436 | 26,374 | 0 | 0.45 | 0.64 |
-| **Total ejecución** | | **25** | | | **58** | **1.24** | **1.76** |
-| Acumulado del mes (6 ejecuciones) | | | | | | 8.26 | 11.75 |
-| Acumulado desde 2026-11-04 (19 ejecuciones) | | | | | | 24.26 | 34.52 |
+| claude-haiku-5-5 | collector | 12 | 746,332 | 99,802 | 57 | 0.69 | 0.99 |
+| claude-sonnet-5-5 | analyst, people, local_trends | 4 | 117,317 | 37,765 | 0 | 0.61 | 0.87 |
+| **Total ejecución** | | **16** | | | **57** | **1.31** | **1.86** |
+| Acumulado del mes (7 ejecuciones) | | | | | | 9.57 | 13.61 |
+| Acumulado desde 2026-11-04 (20 ejecuciones) | | | | | | 25.57 | 36.38 |
 
 Estimación con los precios de `config.yaml` (USD por millón de tokens, búsqueda web USD 10 por 1,000) y cambio USD 1 = AUD 1.4228. El cobro exacto está en la Console de Anthropic.
 
